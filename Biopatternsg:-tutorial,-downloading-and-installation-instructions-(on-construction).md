@@ -8,7 +8,7 @@ Biopatternsg is system that built gene regulatory networks from a basic collecti
 
 BioPatternsg only is available on Linux environments, by now. Java 8 or higher, and Prolog version 7.2.3, or higher, are required. Here we describe the installation from the sources.
 
-If you have access to our server then run the system and follow de researchers' guide from section 2.
+If you have access to our server then run the system and follow de [The researcher's guide](https://drive.google.com/file/d/1aKyzF1PlYZ1dOdyffCxtinD_xWQl23pI/view?usp=sharing) from section 2.
 
 Steps for installing BioPatternsg:
 
@@ -118,7 +118,7 @@ Steps for installing BioPatternsg:
 
 > > > > $ java -jar bioPatternsg
 
-> > > > Proceed as described in the section 2 of the bioPatternsg-reseacher-guide.  It is recommended to follow the trace described in the Annex A of the same guide.
+> > > > Proceed as described in the section 2 of [The researcher's guide](https://drive.google.com/file/d/1aKyzF1PlYZ1dOdyffCxtinD_xWQl23pI/view?usp=sharing).  It is recommended to follow the trace described in the Annex A of the same guide.
 
 
 
