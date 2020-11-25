@@ -96,7 +96,7 @@ Steps for installing BioPatternsg:
 > > > > test 11...passed
 > > > > test 101...130000013010313031...7474676767687588889898989899898989898898989898999999passed
 
-4) Download, unzip and run bioPatternsg. To downloa the system use the <CODE> icon.
+4) Download, unzip and run bioPatternsg. To download the zip file of the system use the CODE icon.
 It is recommended to run the system on a server, since the modeling processes usually require important computational time and resources. The system runs on a personal computer but we recommend at least 4-8 GB of RAM and recent generation processors.
 
 > > > > Unzip the system using the following command:
@@ -105,14 +105,23 @@ It is recommended to run the system on a server, since the modeling processes us
 > > > > Go to the bioPatternsg folder. The folder must contain the following elements:
 
 > > > > bioPatternsg.jar   % The system.
+
 > > > > data		   % Folder containing the data required for the different experiments related to each GRN.
+
 > > > > language	   % Texts messages used in the system menus in different languages.	
+
 > > > > lib		   % Libraries supporting the system.
+
 > > > > minery		   % It will contain the models for each GRN and the models integration for each one of these.
+
 > > > > README.TXT         % Includes this installation guide.
+
 > > > > bioinformant_summarizer	% Summarizing system that allows the processing of abstracts.
+
 > > > > scripts		        % scripts for the development of queries and regulatory pathways searches
+
 > > > > bioPatternsg-reseacher-guide		% User guide
+
 > > > > bioPatternsg-guia-del-investigador 	% User guide (spanish)
 
 > > > > Run the following command and choose a language.
