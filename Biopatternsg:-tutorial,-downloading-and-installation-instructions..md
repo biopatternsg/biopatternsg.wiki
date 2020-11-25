@@ -122,10 +122,6 @@ It is recommended to run the system on a server, since the modeling processes us
 
 > > > > > scripts		        % scripts for the development of queries and regulatory pathways searches
 
-> > > > > bioPatternsg-reseacher-guide		% User guide
-
-> > > > > bioPatternsg-guia-del-investigador 	% User guide (spanish)
-
 > > * Run the following command and choose a language.
 
 > > * $ java -jar bioPatternsg
