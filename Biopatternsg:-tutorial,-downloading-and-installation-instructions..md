@@ -100,29 +100,29 @@ Steps for installing BioPatternsg:
 It is recommended to run the system on a server, since the modeling processes usually require important computational time and resources. The system runs on a personal computer but we recommend at least 4-8 GB of RAM and recent generation processors.
 
 > > > > Unzip the system using the following command:
-> > > > $ unzip bioPatternsg.zip
+> > > > > $ unzip bioPatternsg.zip
 
-> > > > Go to the bioPatternsg folder. The folder must contain the following elements:
+> > > > > Go to the bioPatternsg folder. The folder must contain the following elements:
 
-> > > > bioPatternsg.jar   % The system.
+> > > > > bioPatternsg.jar   % The system.
 
-> > > > data		   % Folder containing the data required for the different experiments related to each GRN.
+> > > > > data		   % Folder containing the data required for the different experiments related to each GRN.
 
-> > > > language	   % Texts messages used in the system menus in different languages.	
+> > > > > language	   % Texts messages used in the system menus in different languages.	
 
-> > > > lib		   % Libraries supporting the system.
+> > > > > lib		   % Libraries supporting the system.
 
-> > > > minery		   % It will contain the models for each GRN and the models integration for each one of these.
+> > > > > minery		   % It will contain the models for each GRN and the models integration for each one of these.
 
-> > > > README.TXT         % Includes this installation guide.
+> > > > > README.TXT         % Includes this installation guide.
 
-> > > > bioinformant_summarizer	% Summarizing system that allows the processing of abstracts.
+> > > > > bioinformant_summarizer	% Summarizing system that allows the processing of abstracts.
 
-> > > > scripts		        % scripts for the development of queries and regulatory pathways searches
+> > > > > scripts		        % scripts for the development of queries and regulatory pathways searches
 
-> > > > bioPatternsg-reseacher-guide		% User guide
+> > > > > bioPatternsg-reseacher-guide		% User guide
 
-> > > > bioPatternsg-guia-del-investigador 	% User guide (spanish)
+> > > > > bioPatternsg-guia-del-investigador 	% User guide (spanish)
 
 > > > > Run the following command and choose a language.
 
