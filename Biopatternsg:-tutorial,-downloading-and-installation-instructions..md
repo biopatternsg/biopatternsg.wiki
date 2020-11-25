@@ -73,6 +73,7 @@ Steps for installing BioPatternsg:
 > > * Save the bashrc file, log out and reopen the terminal. Check the content of the environment variables.
 
 > > * Run the following command:
+
 > > * $ cd /usr/local/swi-prolog/lib/swipl-7.2.3/doc/packages/examples/jpl/java/Test
 
 > > * Run the following command to verify the correct communication between Prolog and Java.
