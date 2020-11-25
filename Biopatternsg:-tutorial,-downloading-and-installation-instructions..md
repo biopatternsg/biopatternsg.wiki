@@ -45,22 +45,22 @@ Steps for installing BioPatternsg:
 > > > > libyaml-dev \\
 > > > > openjdk-8-jdk junit4
 
-> > > > Go to the /root directory and open the file located at ./.bashrc, adding the following lines:
+> > * Go to the /root directory and open the file located at ./.bashrc, adding the following lines:
 
 > > > > export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:
 > > > > /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64:
 > > > > /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64/server/:
 > > > > /usr/local/swi-prolog/lib/swipl-7.2.3/lib/x86_64-linux/
 
-> > > > Edit the line export  LD_LIBRARY_PATH so that it is on one line.
+> > * Edit the line export  LD_LIBRARY_PATH so that it is on one line.
 
-> > > > Save the bashrc file and log out as super user. Reopen the terminal as super user and verify the environment variable LD_LIBRARY_PATH.
+> > * Save the bashrc file and log out as super user. Reopen the terminal as super user and verify the environment variable LD_LIBRARY_PATH.
 
-> > > > Go to the swipl-7.2.3 folder and run the build.sh script. The Prolog installation will end after some minutes.
+> > * Go to the swipl-7.2.3 folder and run the build.sh script. The Prolog installation will end after some minutes.
 
-> > > > Verify the following sentence “loading library (jpl) …… ..… ... ok” in the list of installed libraries.
+> > * Verify the following sentence “loading library (jpl) …… ..… ... ok” in the list of installed libraries.
 
-> > > > Log out as super user and open a terminal in user mode. Open the ./.bashrc in user mode and add the following lines:
+> > * Log out as super user and open a terminal in user mode. Open the ./.bashrc in user mode and add the following lines:
 
 > > > > export LD_PRELOAD=/usr/local/swi-prolog/lib/swipl-7.2.3/lib/x86_64-linux/libjpl.so
 > > > > export PATH=$PATH:/usr/local/swi-prolog/bin
@@ -70,16 +70,16 @@ Steps for installing BioPatternsg:
 > > > > /usr/local/swi-prolog/lib/swipl-7.2.3/lib:
 > > > > /usr/local/swi-prolog/lib/swipl-7.2.3/lib/x86_64-linux/
 
-> > > > Save the bashrc file, log out and reopen the terminal. Check the content of the environment variables.
+> > * Save the bashrc file, log out and reopen the terminal. Check the content of the environment variables.
 
-> > > > Run the following command:
-> > > > $ cd /usr/local/swi-prolog/lib/swipl-7.2.3/doc/packages/examples/jpl/java/Test
+> > * Run the following command:
+> > * $ cd /usr/local/swi-prolog/lib/swipl-7.2.3/doc/packages/examples/jpl/java/Test
 
-> > > > Run the following command to verify the correct communication between Prolog and Java.
+> > * Run the following command to verify the correct communication between Prolog and Java.
 
-> > > > $ cd ./run.sh
+> > * $ cd ./run.sh
 
-> > > > The output to the command should be (repeat the command if some test fails):
+> > * The output to the command should be (repeat the command if some test fails):
 
 > > > > JPL demo: Test
 > > > > test 0...passed
