@@ -100,10 +100,11 @@ Steps for installing BioPatternsg:
 4) Download, unzip and run bioPatternsg. To download the zip file of the system use the CODE icon.
 It is recommended to run the system on a server, since the modeling processes usually require important computational time and resources. The system runs on a personal computer but we recommend at least 4-8 GB of RAM and recent generation processors.
 
-> > > > Unzip the system using the following command:
-> > > > $ unzip bioPatternsg.zip
+> > * Unzip the system using the following command:
 
-> > > > Go to the bioPatternsg folder. The folder must contain the following elements:
+> > * $ unzip bioPatternsg.zip
+
+> > * Go to the bioPatternsg folder. The folder must contain the following elements:
 
 > > > > > bioPatternsg.jar   % The system.
 
@@ -125,11 +126,11 @@ It is recommended to run the system on a server, since the modeling processes us
 
 > > > > > bioPatternsg-guia-del-investigador 	% User guide (spanish)
 
-> > > > Run the following command and choose a language.
+> > * Run the following command and choose a language.
 
-> > > > $ java -jar bioPatternsg
+> > * $ java -jar bioPatternsg
 
-> > > > Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1aKyzF1PlYZ1dOdyffCxtinD_xWQl23pI/view?usp=sharing).  It is recommended to follow the trace described in the Annex A of the same guide.
+> > *  Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1aKyzF1PlYZ1dOdyffCxtinD_xWQl23pI/view?usp=sharing).  It is recommended to follow the trace described in the Annex A of the same guide.
 
 
 
