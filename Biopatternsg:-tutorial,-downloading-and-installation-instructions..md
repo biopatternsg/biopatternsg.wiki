@@ -126,7 +126,7 @@ It is recommended to run the system on a server, since the modeling processes us
 
 > > * $ java -jar bioPatternsg
 
-> > *  Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1aKyzF1PlYZ1dOdyffCxtinD_xWQl23pI/view?usp=sharing).  It is recommended to follow the trace described in the Annex A of the same guide.
+> > *  Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
 
 
 
