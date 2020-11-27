@@ -97,7 +97,7 @@ Steps for installing BioPatternsg:
 > > > > test 11...passed
 > > > > test 101...130000013010313031...7474676767687588889898989899898989898898989898999999passed
 
-4) Download, unzip and run bioPatternsg. To download the zip file of the system use the CODE icon.
+4) Download, unzip and run bioPatternsg. [To download the systems'](https://github.com/biopatternsg/biopatternsg/tree/runnable) zip file of the system use the CODE icon.
 It is recommended to run the system on a server, since the modeling processes usually require important computational time and resources. The system runs on a personal computer but we recommend at least 4-8 GB of RAM and recent generation processors.
 
 > > * Unzip the system using the following command:
