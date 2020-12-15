@@ -6,144 +6,78 @@ Biopatternsg is system that built gene regulatory networks from a basic collecti
 
 # **BioPatternsg: Installation, execution and tutorial**
 
-BioPatternsg only is available on servers running Linux environments, by now. Java 8 or higher, and Prolog version 7.2.3, or higher, are required. You can access a server installation of the system using Windows' clients for ssh.
+Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 10. Java 8 or higher, and Prolog version 7.2.3 or higher are required. Here we describe the installation of prolog using apt, which implies the version 8.0.2. About Java, OpenJDK 11 has been used, which is the version that Debian 10 includes by default. If you are a Windows user, the following programs are recommended to access a server: [PuTTY](https://www.putty.org/), to access the server in terminal mode and 2 ) [WinSCP](https://winscp.net/), to access the server in files explorer mode. Terminal mode is used in this guide. The explorer mode will allow you (from Windows) to access the different folders on the server in graphic mode.
 
 If you have access to our server then run the system and follow the [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharing) from section 2. We also recommend section 1 of the guide if you do not have a previous reference about the system works. The mentioned guide also includes the installation instructions described below. The Section 4 below describes how to run the system but prolog and java must be correctly installed first.
 
 Steps for installing BioPatternsg:
 
-1) Download the Prolog sources from https://www.swi-prolog.org/download/stable?show=all. We will use Prolog version 7.2.3. The installation from the sources allows the acces to scripts that verify the correct communication between Java and Prolog. We will assume that the Prolog installation is done in /usr /local /swi-prolog.
+1. Java installation.
 
-2) Install Java as a system utility. This implies that the java libraries are available in /usr/lib/jvm/. In this example we use Java 8.
+Get access as root or use the sudo command, and run the following commands:
 
-3) The Prolog installation proceeds as follows.
+$ sudo apt update
+$ sudo apt install default-jdk
 
-> > * Unzip the Prolog sources in a folder of your choice. This step will generate the swipl-7.2.3 folder.
+Once the installation has finished, check your java version:
 
-> > * Access the terminal in super user mode.
+$ java -version
 
-> > * Access swipl-7.2.3 and make a copy of the build.templ file, under the name build.sh.
+Output:
+openjdk version "11.0.9" 2020-10-20
+OpenJDK Runtime Environment (build 11.0.9+11-post-Debian-1deb10u1)
+OpenJDK 64-Bit Server VM (build 11.0.9+11-post-Debian-1deb10u1, mixed mode, sharin
 
-> > * Edit the build.sh file, modifying the PREFIX variable in this way: PREFIX =/usr/local/swi-prolog. Save and close the file.
+2. Prolog and JPL installation:
 
-> > * Check the Prolog-linked dependencies, as the following link describes at: https://www.swi-prolog.org/build/Debian.html. For Prolog 7.2.3 that means to execute the following command. Note that we use  openjdk-8-jdk junit4 instead of default-jdk junit4.
+Get access as root or use the sudo command, and run the following commands:
 
-> > > > \# apt-get install \\
-> > > > build-essential cmake ninja-build pkg-config \\
-> > > > ncurses-dev libreadline-dev libedit-dev \\
-> > > > libgoogle-perftools-dev \\
-> > > > libunwind-dev \\
-> > > > libgmp-dev \\
-> > > > libssl-dev \\
-> > > > unixodbc-dev \\
-> > > > zlib1g-dev libarchive-dev \\
-> > > > libossp-uuid-dev \\
-> > > > libxext-dev libice-dev libjpeg-dev libxinerama-dev libxft-dev \\
-> > > > libxpm-dev libxt-dev \\
-> > > > libdb-dev \\
-> > > > libpcre3-dev \\
-> > > > libyaml-dev \\
-> > > > openjdk-8-jdk junit4
+$ sudo apt-get update
+$ sudo apt-get install swi-prolog
+$ sudo apt-get install swi-prolog-java
 
-> > * Go to the /root directory and open the file located at ./.bashrc, adding the following lines:
+Edit the your ./.bashrc file, including the following lines (be sure that each export occupies only one line):
 
-> > > > export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:
-> > > > /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64:
-> > > > /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64/server/:
-> > > > /usr/local/swi-prolog/lib/swipl-7.2.3/lib/x86_64-linux/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:
+/usr/lib/jvm/java-11-openjdk-amd64/lib/:
+/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:
+/usr/lib/swi-prolog/lib/:
+/usr/lib/swi-prolog/lib/x86_64-linux/
 
-> > * Edit the line export  LD_LIBRARY_PATH so that it is on one line.
+export LD_PRELOAD=/usr/lib/swi-prolog/lib/x86_64-linux/libjpl.so
 
-> > * Save the bashrc file and log out as super user. Reopen the terminal as super user and verify the environment variable LD_LIBRARY_PATH.
-
-> > * Go to the swipl-7.2.3 folder and run the build.sh script. The Prolog installation will end after some minutes.
-
-> > * Verify the following sentence “loading library (jpl) …… ..… ... ok” in the list of installed libraries.
-
-> > * Log out as super user and open a terminal in user mode. Open the ./.bashrc in user mode and add the following lines:
-
-> > > > export LD_PRELOAD=/usr/local/swi-prolog/lib/swipl-7.2.3/lib/x86_64-linux/libjpl.so
-> > > > export PATH=$PATH:/usr/local/swi-prolog/bin
-> > > > export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:
-> > > > /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64:
-> > > > /usr/lib/jvm/java-8-openjdk-amd64/jre/lib/amd64/server/:	
-> > > > /usr/local/swi-prolog/lib/swipl-7.2.3/lib:
-> > > > /usr/local/swi-prolog/lib/swipl-7.2.3/lib/x86_64-linux/
-
-> > * Save the bashrc file, log out and reopen the terminal. Check the content of the environment variables.
-
-> > * Run the following command:
-
-> > * $ cd /usr/local/swi-prolog/lib/swipl-7.2.3/doc/packages/examples/jpl/java/Test
-
-> > * Run the following command to verify the correct communication between Prolog and Java.
-
-> > * $ cd ./run.sh
-
-> > * The output to the command should be (repeat the command if some test fails):
-
-> > > > JPL demo: Test
-> > > > test 0...passed
-> > > > test 1...passed
-> > > > test 2...passed
-> > > > test 3...passed
-> > > > test 4...passed
-> > > > test 5...passed
-> > > > test 6...passed
-> > > > test 7...passed
-> > > > test 8...passed
-> > > > test 9...passed
-> > > > test 10...passed
-> > > > test 11...passed
-> > > > test 101...130000013010313031...7474676767687588889898989899898989898898989898999999passed
-
-4) Download, unzip and run bioPatternsg. [To download the systems'](https://github.com/biopatternsg/biopatternsg/tree/runnable) zip file of the system use the CODE icon.
-It is recommended to run the system on a server, since the modeling processes usually require important computational time and resources. The system runs on a personal computer but we recommend at least 4-8 GB of RAM and recent generation processors.
-
-> > * Unzip the system using the following command:
-
-> > * $ unzip bioPatternsg.zip
-
-> > * Go to the bioPatternsg folder. The folder must contain the following elements:
-
-> > > > > bioPatternsg.jar   % The system.
-
-> > > > > data		   % Folder containing the data required for the different experiments related to each GRN.
-
-> > > > > language	   % Texts messages used in the system menus in different languages.	
-
-> > > > > lib		   % Libraries supporting the system.
-
-> > > > > minery		   % It will contain the models for each GRN and the models integration for each one of these.
-
-> > > > > README.TXT         % Includes this installation guide.
-
-> > > > > bioinformant_summarizer	% Summarizing system that allows the processing of abstracts.
-
-> > > > > scripts		        % scripts for the development of queries and regulatory pathways searches
-
-> > * Run the following command and choose a language.
-
-> > * $ java -jar bioPatternsg
-
-> > *  Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
+3) Installing and running biopatternsg (git option):
 
 
+4) Installing and running biopatternsg (zip option):
+
+To install biopatterns, you only need to download it, unzip it and run it. Get access [to download the systems'](https://github.com/biopatternsg/biopatternsg/tree/runnable) zip file and use the CODE icon. Since modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but this must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
+
+Unzip the system using the following command:
+
+$ unzip biopatternsg-runnable.zip
+
+Go to the biopatternsg-runnable folder. The mentioned folder should contain the following items:
 
 
+ > bioPatternsg.jar   % The system.
 
+ > data		   % Folder containing the data required for the different experiments related to each GRN.
 
+ > language	   % Texts messages used in the system menus in different languages.	
 
+ > lib		   % Libraries supporting the system.
 
+ > minery		   % It will contain the models for each GRN and the models integration for each one of these.
 
+ > README.TXT         % Includes this installation guide.
 
+ > bioinformant_summarizer	% Summarizing system that allows the processing of abstracts.
 
+ > scripts		        % scripts for the development of queries and regulatory pathways searches
 
-	
+Run the following command and choose a language.
 
+$ java -jar bioPatternsg
 
-
-
-
-
-
+Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
