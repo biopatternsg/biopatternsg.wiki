@@ -46,10 +46,61 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:
 
 export LD_PRELOAD=/usr/lib/swi-prolog/lib/x86_64-linux/libjpl.so
 
-3) Installing and running biopatternsg (git option):
+3) Installing biopatternsg (git option):
 
+Make a directory named biopatternsg:
 
-4) Installing and running biopatternsg (zip option):
+$ mkdir biopatternsg
+
+Change to the biopatternsg directory:
+
+$ cd biopatternsg
+
+Run the following commands:
+
+$ git init
+
+$ git remote add origin https://github.com/biopatternsg/biopatternsg.git
+
+$ git fetch origin
+
+$ git checkout runnable
+
+Output:
+Branch 'runnable' set up to track remote branch 'runnable' from 'origin'.
+Switched to a new branch 'runnable'
+
+The output above means you are already synchronized to the runnable version of the system.
+
+List the contents of the biopatternsg folder:
+
+$ ls
+
+It must shows somwthing like: 
+
+ > bioPatternsg.jar   % The system.
+
+ > data		   % Folder containing the data required for the different experiments related to each GRN.
+
+ > language	   % Texts messages used in the system menus in different languages.	
+
+ > lib		   % Libraries supporting the system.
+
+ > minery		   % It will contain the models for each GRN and the models integration for each one of these.
+
+ > README.TXT         % Includes this installation guide.
+
+ > bioinformant_summarizer	% Summarizing system that allows the processing of abstracts.
+
+ > scripts		        % scripts for the development of queries and regulatory pathways searches.
+
+Run the following command and choose a language.
+
+$ java -jar bioPatternsg
+
+Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
+
+4) Installing biopatternsg (zip option):
 
 To install biopatterns, you only need to download it, unzip it and run it. Get access [to download the systems'](https://github.com/biopatternsg/biopatternsg/tree/runnable) zip file and use the CODE icon. Since modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but this must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
 
