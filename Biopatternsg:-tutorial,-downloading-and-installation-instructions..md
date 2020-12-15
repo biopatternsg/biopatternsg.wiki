@@ -17,6 +17,7 @@ Steps for installing Biopatternsg:
 Get access as root or use the sudo command, and run the following commands:
 
 $ sudo apt update
+
 $ sudo apt install default-jdk
 
 Once the installation has finished, check your java version:
@@ -33,7 +34,9 @@ OpenJDK 64-Bit Server VM (build 11.0.9+11-post-Debian-1deb10u1, mixed mode, shar
 Get access as root or use the sudo command, and run the following commands:
 
 $ sudo apt-get update
+
 $ sudo apt-get install swi-prolog
+
 $ sudo apt-get install swi-prolog-java
 
 Edit the your ./.bashrc file, including the following lines (be sure that each export occupies only one line):
@@ -70,13 +73,13 @@ Output:
 Branch 'runnable' set up to track remote branch 'runnable' from 'origin'.
 Switched to a new branch 'runnable'
 
-The output above means you are already synchronized to the runnable version of the system.
+The output above means you are already synchronized with the runnable version of the system.
 
 List the contents of the biopatternsg folder:
 
 $ ls
 
-It must shows somwthing like: 
+It must shows something like: 
 
  > biopatternsg.jar   % The system.
 
@@ -86,7 +89,7 @@ It must shows somwthing like:
 
  > lib		   % Libraries supporting the system.
 
- > minery		   % It will contain the models for each GRN and the models integration for each one of these.
+ > minery	   % It will contain the models for each GRN and the models integration for each one of these.
 
  > README.TXT         % Includes this installation guide.
 
