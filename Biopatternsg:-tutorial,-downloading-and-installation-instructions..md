@@ -74,7 +74,7 @@ Output:
 Branch 'runnable' set up to track remote branch 'runnable' from 'origin'.
 Switched to a new branch 'runnable'
 
-The output above means you are already synchronized with the runnable version of the system.
+The output above means that you are already synchronized with the runnable version of the system.
 
 List the contents of the biopatternsg folder:
 
