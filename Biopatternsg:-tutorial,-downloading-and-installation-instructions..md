@@ -11,9 +11,9 @@ LOPEZ PRATO, Jose Hermes; DAVILA QUINTERO, Jacinto Alfonso. A logical and ontolo
 
 Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 10. Java 8 or higher, and Prolog version 7.2.3 or higher are required. Here we describe the installation of prolog using apt, which implies the version 8.0.2. About Java, OpenJDK 11 has been used, which is the version that Debian 10 includes by default. If you are a Windows user, the following programs are recommended to access a server: [PuTTY](https://www.putty.org/), to access the server in terminal mode and 2 ) [WinSCP](https://winscp.net/), to access the server in files explorer mode. Terminal mode is used in this guide. The explorer mode will allow you (from Windows) to access the different folders on the server in graphic mode.
 
-If you are a developer, please follow the instructions at the end of this page. An example using Netbeans, will show you how to get access to the code and run the system.
-
 If you have access to our server then run the system and follow the [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharing) from section 2. We also recommend section 1 of the guide if you do not have a previous reference about how the system works. The mentioned guide also includes the installation instructions described below. The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
+
+If you are a developer, please follow the instructions at the end of this page. An example using Netbeans, will show you how to get access to the code and run the system.
 
 Steps for installing Biopatternsg:
 
