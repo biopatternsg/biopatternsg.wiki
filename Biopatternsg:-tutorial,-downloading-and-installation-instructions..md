@@ -9,7 +9,9 @@ LOPEZ PRATO, Jose Hermes; DAVILA QUINTERO, Jacinto Alfonso. A logical and ontolo
 
 # **Biopatternsg: Installation, execution and tutorial**
 
-Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 10. Java 8 or higher, and Prolog version 7.2.3 or higher are required. Here we describe the installation of prolog using apt, which implies the version 8.0.2. About Java, OpenJDK 11 has been used, which is the version that Debian 10 includes by default. If you are a Windows user, the following programs are recommended to access a server: [PuTTY](https://www.putty.org/), to access the server in terminal mode and 2 ) [WinSCP](https://winscp.net/), to access the server in files explorer mode. Terminal mode is used in this guide. The explorer mode will allow you (from Windows) to access the different folders on the server in graphic mode.How to Cite
+Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 10. Java 8 or higher, and Prolog version 7.2.3 or higher are required. Here we describe the installation of prolog using apt, which implies the version 8.0.2. About Java, OpenJDK 11 has been used, which is the version that Debian 10 includes by default. If you are a Windows user, the following programs are recommended to access a server: [PuTTY](https://www.putty.org/), to access the server in terminal mode and 2 ) [WinSCP](https://winscp.net/), to access the server in files explorer mode. Terminal mode is used in this guide. The explorer mode will allow you (from Windows) to access the different folders on the server in graphic mode.
+
+If you are a developer, please follow the instructions at the end of this page. An example using Netbeans, will show you how to get access to the code and run the system.
 
 If you have access to our server then run the system and follow the [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharing) from section 2. We also recommend section 1 of the guide if you do not have a previous reference about how the system works. The mentioned guide also includes the installation instructions described below. The Section 4 below describes how to run the system but prolog and java must be correctly installed first.
 
@@ -18,6 +20,7 @@ Steps for installing Biopatternsg:
 1. Java installation.
 
 Get access as root or use the sudo command, and run the following commands:
+How to Cite
 
 $ sudo apt update
 
@@ -139,3 +142,74 @@ Run the following command and choose a language.
 $ java -jar biopatternsg
 
 Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
+
+5) Running the system (using NetBeans).
+
+Follow the instructions 1, 2 and 3. They will ensure you that your machine is well configurated to run the code in your framework; besides offering you the data and minery folders, requiered later to run properly the system using NetBeans.
+
+Now, proceed to define your local version of the system's sources:
+
+Make a directory named biopatternsg:
+
+$ mkdir biopatternsg
+
+Change to the biopatternsg directory:
+
+$ cd biopatternsg
+
+Run the following commands:
+
+$ git init
+
+$ git remote add origin https://github.com/biopatternsg/biopatternsg.git
+
+$ git fetch origin master
+
+Output:
+From https://github.com/biopatternsg/biopatternsg
+ * branch            master     -> FETCH_HEAD
+ * [new branch]      master     -> origin/master
+
+Run the following command to pull the system's code:
+
+$ git pull origin master
+
+Output:
+From https://github.com/biopatternsg/biopatternsg
+ * branch            master     -> FETCH_HEAD
+
+Copy the local folders data and minery, from the local runnable branch, to the local master branch. This will offer you the data and the minery examples, need it to run the system properly.
+
+Open up the project.
+
+If some jar files seems to be lost, please add them. Usually the jpl.jar and GSON.jar could requiere this step (but maybe not). You will locate those jars in the lib folder of the project.
+
+The main class of the system is pipeline.BioPattern. Go to the Properties of the project, select the Run tab, and make sure that the mentioned class is declared as the main one.
+
+In Properties>Run, section VM optios, set up the following line:
+
+-Djava.library.path="/usr/lib/swi-prolog/lib/x86_64-linux/"
+
+Run the system, you should see the following initial menu:
+
+BioPatternsg
+
+1.- ENGLISH
+2.- ESPAÑOL
+
+Follow the user/researcher guide.
+
+If you have any problem do not hesitate to contact usin at this email address: josesmooth@gmail.com.
+
+
+
+
+
+
+
+
+
+
+
+
+
