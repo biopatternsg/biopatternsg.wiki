@@ -199,7 +199,7 @@ BioPatternsg
 
 Follow the user/researcher guide.
 
-If you have any problem do not hesitate to contact usin at this email address: josesmooth@gmail.com.
+If you have any problem do not hesitate to contact us at this email address: josesmooth@gmail.com.
 
 
 
