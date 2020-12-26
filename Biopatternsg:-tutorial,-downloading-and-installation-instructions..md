@@ -11,7 +11,7 @@ Biopatterns runs on Linux environments so far, but once installed on a server, i
 
 If you have access to our server then run the system and follow the [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharing) from section 2. We also recommend section 1 of the guide if you do not have a previous reference about how the system works. The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
 
-If you are a developer, please follow the instructions at the end of this page. An example using Netbeans, will show you how to get access to the code and run the system.
+If you are a developer, please follow the instructions at the end of this page. An example using NetBeans will show you how to get access to the code and run the system. We recommend to follow the instructions 1, 2, and 3, to be sure that everything is well configured.
 
 Steps for installing Biopatternsg:
 
