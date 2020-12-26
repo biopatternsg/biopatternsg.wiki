@@ -45,13 +45,9 @@ $ sudo apt-get install swi-prolog
 
 $ sudo apt-get install swi-prolog-java
 
-Edit the your ./.bashrc file, including the following lines (be sure that each export occupies only one line):
+Edit the your ./.bashrc file, including the following lines (be sure that each <export> occupies only one line):
 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:
-/usr/lib/jvm/java-11-openjdk-amd64/lib/:
-/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:
-/usr/lib/swi-prolog/lib/:
-/usr/lib/swi-prolog/lib/x86_64-linux/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:/usr/lib/swi-prolog/lib/:/usr/lib/swi-prolog/lib/x86_64-linux/
 
 export LD_PRELOAD=/usr/lib/swi-prolog/lib/x86_64-linux/libjpl.so
 
@@ -104,9 +100,11 @@ It must shows something like:
 
  > scripts		        % scripts for the development of queries and regulatory pathways searches.
 
-Run the following command and choose a language.
+Run the following command to track the terminal in which the system will be running.
+$ screen
 
-$ java -jar biopatternsg
+Run the system using the following command; then choose a language.
+$ java -jar biopatternsg.jar
 
 Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
 
@@ -139,7 +137,7 @@ Go to the biopatternsg-runnable folder. The mentioned folder should contain the 
 
 Run the following command and choose a language.
 
-$ java -jar biopatternsg
+$ java -jar biopatternsg.jar
 
 Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
 
@@ -186,7 +184,7 @@ If some jar files seems to be lost, please add them. Usually the jpl.jar and GSO
 
 The main class of the system is pipeline.BioPattern. Go to the Properties of the project, select the Run tab, and make sure that the mentioned class is declared as the main one.
 
-In Properties>Run, section VM optios, set up the following line:
+In the Properties>Run tab, section VM options, set up the following line:
 
 -Djava.library.path="/usr/lib/swi-prolog/lib/x86_64-linux/"
 
@@ -197,7 +195,7 @@ BioPatternsg
 1.- ENGLISH
 2.- ESPAÑOL
 
-Follow the user/researcher guide.
+Please, follow the researcher's guide.
 
 If you have any problem do not hesitate to contact us at this email address: josesmooth@gmail.com.
 
