@@ -100,7 +100,7 @@ It must shows something like:
 
  > scripts		        % scripts for the development of queries and regulatory pathways searches.
 
-Run the following command to track the terminal in which the system will be running.
+Run the following command to track the terminal in which the system will run.
 $ screen
 
 Run the system using the following command; then choose a language.
@@ -135,8 +135,10 @@ Go to the biopatternsg-runnable folder. The mentioned folder should contain the 
 
  > scripts		        % scripts for the development of queries and regulatory pathways searches
 
-Run the following command and choose a language.
+Run the following command to track the terminal in which the system will run.
+$ screen
 
+Run the system using the following command; then choose a language.
 $ java -jar biopatternsg.jar
 
 Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
@@ -198,16 +200,3 @@ BioPatternsg
 Please, follow the researcher's guide.
 
 If you have any problem do not hesitate to contact us at this email address: josesmooth@gmail.com.
-
-
-
-
-
-
-
-
-
-
-
-
-
