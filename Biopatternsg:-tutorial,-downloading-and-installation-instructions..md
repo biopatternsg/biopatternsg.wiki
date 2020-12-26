@@ -9,7 +9,7 @@ Lopez J., Ramirez Y., Davila J., Bastidas M. A logical and ontological framework
 
 Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 10. Java 8 or higher, and Prolog version 7.2.3 or higher are required. Here we describe the installation of prolog using apt, which implies the version 8.0.2. About Java, OpenJDK 11 has been used, which is the version that Debian 10 includes by default. If you are a Windows user, the following programs are recommended to access a server: [PuTTY](https://www.putty.org/), to access the server in terminal mode and 2 ) [WinSCP](https://winscp.net/), to access the server in files explorer mode. Terminal mode is used in this guide. The explorer mode will allow you (from Windows) to access the different folders on the server in graphic mode.
 
-If you have access to our server then run the system and follow the [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharing) from section 2. We also recommend section 1 of the guide if you do not have a previous reference about how the system works. The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
+If you have access to our server then run the system and follow the [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharing) from section 2. We also recommend section 1 of the guide if you do not have a previous reference about how the system works. The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first. Use the section 3 of this wiki from the line "List the contents of the ..." to know how to track your experiments using the screen command.
 
 If you are a developer, please follow the instructions at the end of this page. An example using NetBeans will show you how to get access to the code and run the system. We recommend to follow the instructions 1, 2, and 3, to be sure that everything is well configured.
 
@@ -99,12 +99,14 @@ It must shows something like:
  > scripts		        % scripts for the development of queries and regulatory pathways searches.
 
 Run the following command to track the terminal in which the system will run.
+
 $ screen
 
 Run the system using the following command; then choose a language.
+
 $ java -jar biopatternsg.jar
 
-Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
+Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to fbiopatternsg folderollow the trace described in the Annex A of the same guide.
 
 Once your session has finished you can end the tracking of your terminal using <Ctrl> + <d>. If you want to leave your experiment running, then use the <Ctrl> + <a> + <d> keys. You can leave the server at that moment and later, recover your session using screen -r.
 
