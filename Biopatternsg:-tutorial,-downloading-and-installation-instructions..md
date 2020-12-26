@@ -5,8 +5,6 @@ Biopatternsg is system that built gene regulatory networks from a basic collecti
 How to Cite:
 Lopez J., Ramirez Y., Davila J., Bastidas M. A logical and ontological framework for knowledge discovery on gene regulatory networks. Case study: Bile Acid and Xenobiotic System (BAXS). Journal of Bioinformatics and Genomics, [S.l.], n. 2 (14), dec. 2020. ISSN 2530-1381. Available at: <http://journal-biogen.org/article/view/236>. Date accessed: 19 dec. 2020. doi: http://dx.doi.org/10.18454/jbg.2020.2.14.1.
 
-**The different resources that will be mentioned in this wiki can be downloaded from**: [biopatternsg, data and modeling examples](https://github.com/biopatternsg/biopatternsg/tree/runnable). 
-
 # **Biopatternsg: Installation, execution and tutorial**
 
 Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 10. Java 8 or higher, and Prolog version 7.2.3 or higher are required. Here we describe the installation of prolog using apt, which implies the version 8.0.2. About Java, OpenJDK 11 has been used, which is the version that Debian 10 includes by default. If you are a Windows user, the following programs are recommended to access a server: [PuTTY](https://www.putty.org/), to access the server in terminal mode and 2 ) [WinSCP](https://winscp.net/), to access the server in files explorer mode. Terminal mode is used in this guide. The explorer mode will allow you (from Windows) to access the different folders on the server in graphic mode.
