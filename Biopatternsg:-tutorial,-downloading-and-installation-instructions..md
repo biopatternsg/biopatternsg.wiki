@@ -50,7 +50,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-11-openjdk-amd64/lib/:
 export LD_PRELOAD=/usr/lib/swi-prolog/lib/x86_64-linux/libjpl.so
 
 3) Installing biopatternsg (git option):
-Since the modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but this must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
+Since the modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but it must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
 
 Make a directory named biopatternsg:
 
@@ -112,7 +112,7 @@ Once your session has finished you can end the tracking of your terminal using <
 
 4) Installing biopatternsg (zip option):
 
-To install biopatterns, you only need to download it, unzip it and run it. Get access [to download the systems'](https://github.com/biopatternsg/biopatternsg/tree/runnable) zip file and use the CODE icon. Since modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but this must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
+To install biopatterns, you only need to download it, unzip it and run it. Get access [to download the systems'](https://github.com/biopatternsg/biopatternsg/tree/runnable) zip file and use the CODE icon. Since modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but it must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
 
 Unzip the system using the following command:
 
