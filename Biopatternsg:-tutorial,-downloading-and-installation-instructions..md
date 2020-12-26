@@ -108,6 +108,8 @@ $ java -jar biopatternsg.jar
 
 Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
 
+Once your session has finished, or you want to leave your experiment running, use the <Ctrl> + <a> + <d> keys. You can leave the server at that moment and, later, recover your session using screen -r.
+
 4) Installing biopatternsg (zip option):
 
 To install biopatterns, you only need to download it, unzip it and run it. Get access [to download the systems'](https://github.com/biopatternsg/biopatternsg/tree/runnable) zip file and use the CODE icon. Since modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but this must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
@@ -142,6 +144,8 @@ Run the system using the following command; then choose a language.
 $ java -jar biopatternsg.jar
 
 Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
+
+Once your session has finished, or you want to leave your experiment running, use the <Ctrl> + <a> + <d> keys. You can leave the server at that moment and, later, recover your session using screen -r.
 
 5) Running the system (using NetBeans).
 
