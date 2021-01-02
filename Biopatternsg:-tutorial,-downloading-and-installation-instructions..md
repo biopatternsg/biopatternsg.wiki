@@ -108,7 +108,7 @@ $ java -jar biopatternsg.jar
 
 Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to fbiopatternsg folderollow the trace described in the Annex A of the same guide.
 
-Once your session has finished you can end the tracking of your terminal using <Ctrl> + <d>. If you want to leave your experiment running, then use the /<Ctrl/> + <a> + <d> keys. You can leave the server at that moment and later, recover your session using screen -r.
+Once your session has finished you can end the tracking of your terminal using Ctrl + d. If you want to leave your experiment running, then use the Ctrl + a + d keys. You can leave the server at that moment and later, recover your session using screen -r.
 
 4) Installing biopatternsg (zip option):
 
@@ -145,7 +145,7 @@ $ java -jar biopatternsg.jar
 
 Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
 
-Once your session has finished you can end the tracking of your terminal using <Ctrl> + <d>. If you want to leave your experiment running, then use the <Ctrl> + <a> + <d> keys. You can leave the server at that moment and later, recover your session using screen -r.
+Once your session has finished you can end the tracking of your terminal using Ctrl + d. If you want to leave your experiment running, then use the //<Ctrl + a + d keys. You can leave the server at that moment and later, recover your session using screen -r.
 
 5) Running the system (using NetBeans).
 
