@@ -43,7 +43,7 @@ $ sudo apt-get install swi-prolog
 
 $ sudo apt-get install swi-prolog-java
 
-Edit the your ./.bashrc file, including the following lines (be sure that each <export> occupies only one line):
+Edit the your ./.bashrc file, including the following lines (be sure that each export occupies only one line):
 
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:/usr/lib/swi-prolog/lib/:/usr/lib/swi-prolog/lib/x86_64-linux/
 
