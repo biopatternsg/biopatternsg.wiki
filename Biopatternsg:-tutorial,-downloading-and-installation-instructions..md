@@ -106,7 +106,7 @@ Run the system using the following command; then choose a language.
 
 $ java -jar biopatternsg.jar
 
-Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to fbiopatternsg folderollow the trace described in the Annex A of the same guide.
+Proceed as described in section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to fbiopatternsg folderollow the trace described in the Annex A of the same guide.
 
 Once your session has finished you can end the tracking of your terminal using Ctrl + d. If you want to leave your experiment running, then use the Ctrl + a + d keys. You can leave the server at that moment and later, recover your session using screen -r.
 
@@ -147,13 +147,13 @@ $ screen
 Run the system using the following command; then choose a language.
 $ java -jar biopatternsg.jar
 
-Proceed as described in the section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
+Proceed as described in section 2 of [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin).  It is recommended to follow the trace described in the Annex A of the same guide.
 
 Once your session has finished you can end the tracking of your terminal using Ctrl + d. If you want to leave your experiment running, then use the Ctrl + a + d keys. You can leave the server at that moment and later, recover your session using screen -r.
 
 5) Running the system (using NetBeans).
 
-Follow the instructions 1, 2 and 3. They will ensure you that your machine is well configurated to run the code in your framework; besides offering you the data and minery folders, requiered later to run properly the system using NetBeans.
+Follow the instructions 1, 2 and 3. They will ensure you that your machine is well configured to run the code in your framework; besides offering you the data and minery folders, required later to run the system properly using NetBeans.
 
 Now, proceed to define your local version of the system's sources:
 
