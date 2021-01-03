@@ -78,7 +78,7 @@ The output above means that you are already synchronized with the runnable versi
 
 --> List the contents of the biopatternsg folder:
 
-$ ls
+$ ls -l
 
 It must shows something like: 
 
@@ -118,8 +118,11 @@ Unzip the system using the following command:
 
 $ unzip biopatternsg-runnable.zip
 
-Go to the biopatternsg-runnable folder. The mentioned folder should contain the following items:
+Go to the biopatternsg-runnable folder and list its contents using the following command:
 
+$ ls -l
+
+The mentioned folder should contain the following items:
 
  > biopatternsg.jar   % The system.
 
@@ -138,6 +141,7 @@ Go to the biopatternsg-runnable folder. The mentioned folder should contain the 
  > scripts		        % scripts for the development of queries and regulatory pathways searches
 
 Run the following command to track the terminal in which the system will run.
+
 $ screen
 
 Run the system using the following command; then choose a language.
