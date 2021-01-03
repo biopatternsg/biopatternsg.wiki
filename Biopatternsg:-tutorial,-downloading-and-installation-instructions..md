@@ -190,7 +190,7 @@ Copy the local folders data and minery, from the local runnable branch, to the l
 
 Open up the project.
 
-If some jar files seems to be lost, please add them. Usually the jpl.jar and GSON.jar could requiere this step (but maybe not). You will locate those jars in the lib folder of the project.
+If some jar files seems to be lost, please add them. Usually the jpl.jar and GSON.jar could require this step. You will locate those jars in the lib folder of the project.
 
 The main class of the system is pipeline.BioPattern. Go to the Properties of the project, select the Run tab, and make sure that the mentioned class is declared as the main one.
 
