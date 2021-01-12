@@ -207,4 +207,4 @@ BioPatternsg
 
 Proceed as described in [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin). 
 
-If you have any problem do not hesitate to contact us at this email address: josesmooth@gmail.com.
+If you have any problem, please, do not hesitate to contact us at this email address: josesmooth@gmail.com.
