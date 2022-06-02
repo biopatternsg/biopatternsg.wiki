@@ -67,7 +67,7 @@ $ git init
 
 $ git remote add origin https://github.com/biopatternsg/biopatternsg.git
 
-$ git fetch origin
+$ git fetch origin runnable
 
 $ git checkout runnable
 
@@ -91,13 +91,13 @@ It must shows something like:
 
  > lib		   % Libraries supporting the system.
 
- > minery	   % It will contain the models for each GRN and the models integration for each one of these.
+ > minery	   % It will contain the models for each GRN and the models' integration for each one of these.
 
  > README.TXT         % Includes this installation guide.
 
- > bioinformant_summarizer	% Summarizing system that allows the processing of abstracts.
+ > bioinformant_summarizer	% The Summarizer system that allows the processing of abstracts.
 
- > scripts		        % scripts for the development of queries and regulatory pathways searches.
+ > scripts		        % Scripts for the development of queries and regulatory pathways searches.
 
 Run the following command to track the terminal in which the system will run.
 
