@@ -87,7 +87,7 @@ It must shows something like:
 
  > data		   % Folder containing the data required for the different experiments related to each GRN.
 
- > language	   % Texts messages used in the system menus in different languages.	
+ > language	   % Texts messages used in the system's menus in different languages.	
 
  > lib		   % Libraries supporting the system.
 
@@ -97,7 +97,7 @@ It must shows something like:
 
  > bioinformant_summarizer	% The Summarizer system that allows the processing of abstracts.
 
- > scripts		        % Scripts for the development of queries and regulatory pathways searches.
+ > scripts		        % Scripts for the development of queries and the regulatory pathways searches.
 
 Run the following command to track the terminal in which the system will run.
 
