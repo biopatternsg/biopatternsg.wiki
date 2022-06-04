@@ -172,22 +172,9 @@ $ git init
 
 $ git remote add origin https://github.com/biopatternsg/biopatternsg.git
 
-$ git fetch origin master
-
-Output:
-From https://github.com/biopatternsg/biopatternsg
- * branch            master     -> FETCH_HEAD
- * [new branch]      master     -> origin/master
-
-Run the following command to pull the system's code:
-
 $ git pull origin master
 
-Output:
-From https://github.com/biopatternsg/biopatternsg
- * branch            master     -> FETCH_HEAD
-
-Copy the local folders data and minery, from the local runnable branch, to the local master branch. This will offer you the data and the minery examples, need it to run the system properly.
+please, copy the local folders data and minery, from the local runnable branch, to the local master branch. This will offer you the data and the minery examples needed to run the system properly (see step 3).
 
 Open up the project.
 
