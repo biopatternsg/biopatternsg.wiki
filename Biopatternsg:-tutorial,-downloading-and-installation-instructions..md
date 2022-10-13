@@ -56,9 +56,9 @@ Your system's jpl.jar version probably will be newer than the version stored in 
 
 In you have install prolog manually then the lines to add to the .bashrc file are slightly different. Let's say you have installed prolog at the folder SWI_PROLOG_PATH=/usr/local/swi-prolog/. Here the lines:
 
-export LD_PRELOAD=$SWI_PROLG_PATH:/lib/swipl/lib/x86_64-linux/libjpl.so
+export LD_PRELOAD=$SWI_PROLG_PATH/lib/swipl/lib/x86_64-linux/libjpl.so
 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:/usr/lib/jvm/java-11-openjdk-amd64/include:/usr/lib/jvm/java-11-openjdk-amd64/include/linux:$SWI_PROLOG_PATH:/lib/swipl/lib:$SWI_PROLOG_PATH:/lib/swipl/lib/x86_64-linux
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:/usr/lib/jvm/java-11-openjdk-amd64/include:/usr/lib/jvm/java-11-openjdk-amd64/include/linux:$SWI_PROLOG_PATH/lib/swipl/lib:$SWI_PROLOG_PATH/lib/swipl/lib/x86_64-linux
 
 3) Installing biopatternsg (git option):
 Since the modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but it must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
