@@ -1,4 +1,4 @@
-Welcome to the biopatternsg wik
+Welcome to the biopatternsg wiki!
 
 # **Biopatternsg: Installation, execution and tutorial**
 
