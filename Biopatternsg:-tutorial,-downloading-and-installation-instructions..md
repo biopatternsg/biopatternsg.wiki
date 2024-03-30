@@ -100,8 +100,6 @@ Run the system using the following command; then choose a language.
 
 $ java -jar biopatternsg.jar
 
-
-
 Proceed as described in [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing).
 
 Once your session has finished you can end the tracking of your terminal using Ctrl + d. If you want to leave your experiment running, then use the Ctrl + a + d keys. You can leave the server at that moment and later recover your session using screen -r.
