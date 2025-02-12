@@ -167,7 +167,10 @@ The modeling process will start, and you will see something like this:
 **Searching complementary information for the objects indicated by the expert..
  
 search JAK.......
+
 search JAK3......
+......
+
 
 At his point you can leave the modeling process running as it will spend some time before ending. 
 To leave your modeling process running, use the Ctrl + a + d keys. You can leave the server at that moment and later recover your session using screen -r. Once your session has finished you can end the tracking of your terminal using Ctrl + d.
