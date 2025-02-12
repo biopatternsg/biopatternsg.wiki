@@ -148,12 +148,19 @@ Choose COVID-19-IMMUNOLOGY from the modeling processes' list available.
 Set the following parameters to star a modeling process:
 
 Regulatory region file name: COVID-19RegProm
+
 Confidence value for TFbind (0-100): 98
+
 Number of PDB objects (The amount of PDB objects that must be downloaded): 3
+
 Number of searching levels (Number of levels to build the network): 3
+
 Do you want to specify your own set of PubMed IDs? ..(Y/N): n
+
 Number of PubMed IDs for every pair of combined symbols: 10
+
 Only short names to combine and generate paired symbols... (Y/N): y
+
 
 The modeling process will start, and you will see something like this:
 
