@@ -98,7 +98,7 @@ It must shows something like:
 
 Be sure of having python installed in your system; then set and activate a python virtual environment as we show below:
 
-$ cd \\$HOME
+$ cd \$HOME
 
 $ mkdir envs
 
@@ -117,6 +117,7 @@ $ screen
 Activate the biopatternsg' python virtual environment.
 
 $ cd $HOME
+
 $ source envs/biopatternsg/bin/activate
 
 4) Running a modeling process:
