@@ -2,10 +2,12 @@ Welcome to the biopatternsg wiki!
 
 # **Biopatternsg: Installation, execution and tutorial**
 
-Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 12, Pyhton Python 3.11.2, Java 17 or higher, and Prolog version 9.0.4 or higher are required. Here we describe the installation of prolog using apt. About Java, OpenJDK 17 has been used, which is the default version for Debian 12. If you are a Windows user, the following programs are recommended to access a server:
+Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation that we explains here runs on a machine with Linux Debian 12, Pyhton Python 3.11.2, Java 17, and Prolog version 9.0.4.
 
-1) [PuTTY](https://www.putty.org/), to access the server in terminal mode and;
-2) [WinSCP](https://winscp.net/), to access the server in explorer mode. We use the terminal mode in this guide.
+If you are a Windows user, the following programs are recommended to access a server:
+
+1) [PuTTY](https://www.putty.org/), to access the server in a terminal mode and;
+2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. We use the terminal mode in this guide.
 
 The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
 
