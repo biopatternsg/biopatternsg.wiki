@@ -203,7 +203,7 @@ Activate the biopatternsg's python virtual enviroment as we describe in 3.
 
 Open up netbeans:
 
-(bippatternsg) netbeans &
+(bippatternsg) $ netbeans &
 
 and then, the biopatternsg project.
 
