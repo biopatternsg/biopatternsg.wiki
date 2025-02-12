@@ -98,9 +98,12 @@ It must shows something like:
 
 Be sure of having python installed in your system; then set and activate a python virtual environment as we show below:
 
-$ cd $HOME
+$ cd \\$HOME
+
 $ mkdir envs
+
 $ cd envs
+
 $ python3 -m venv biopatternsg
 
 Run the following command to install the screen application (useful to track the modeling processes)
