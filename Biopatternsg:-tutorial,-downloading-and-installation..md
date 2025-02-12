@@ -119,7 +119,7 @@ $ source envs/biopatternsg/bin/activate
 4) Running a modeling process:
 
 Biopatternsg includes two folders ("data" and "minery"),  to illustrate the modeling process and the kind of results
-that they produce. Going to the data folder we will see a folder named COVID_19, which contains different data settings for different modeling process for COVID-19; let's say we shoose  COVID-19-IMMUNOLOGY from them. Below are the files that we will see in data/COVID-19/COVID-19/-IMMUNOLOGY folder; it is important to know about them before we start a modeling process.
+that they produce. Going to the data folder we will see a folder named COVID_19, which contains different data settings for different modeling process for COVID-19; let's say we shoose  COVID-19-IMMUNOLOGY from them. Below are the files that we will see in the data/COVID-19/COVID-19/-IMMUNOLOGY folder; it is important to know about them before we start a modeling process.
 
 a) COVID-19DNASeq: (optional). This file contains the DNA sequence of a gene, and it is used by the user to explore and offer homologs gene names when a modeling process starts. 
 
@@ -135,7 +135,7 @@ e) pubmed_IDsExp: an optional list of pubmed IDs to include.
 
 Run the biopatternsg system using the following command; then choose a language:
 
-(biopatternsg) $ java -Xmx4096m -jar biopatternsg.jar
+(biopatternsg) $ java -Xmx2048m -jar biopatternsg.jar
 
 Choose COVID-19 from the network's list of GRNs available.
 
@@ -161,7 +161,7 @@ search JAK3......
 At his point you can leave the modeling process running as it will spend some time before ending. 
 To leave your modeling process running, use the Ctrl + a + d keys. You can leave the server at that moment and later recover your session using screen -r. Once your session has finished you can end the tracking of your terminal using Ctrl + d.
 
-For details about the system and the way it works please can go to [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing).
+For details about the system and the way it works, please go to [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing).
 
 **In case you have problems running jpl:**
 
@@ -199,7 +199,13 @@ $ git pull origin master
 
 please, copy the local folders data and minery, from the biopatternsg folder, to the biopatternsg-nb folder. This will offer to you the data and the minery examples needed to run the system properly (see step 3 and 4).
 
-Open up netbeans and the project.
+Activate the biopatternsg's python virtual enviroment as we describe in 3.
+
+Open up netbeans:
+
+(bippatternsg) netbeans &
+
+and then, the biopatternsg project.
 
 If some jar files seems to be lost, please add them. Usually the jpl.jar and GSON.jar could require this step. You will locate those jars in the lib folder of the project.
 
