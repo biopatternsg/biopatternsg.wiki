@@ -143,7 +143,7 @@ Run the biopatternsg system using the following command; then choose a language:
 
 Choose COVID-19 from the network's list of GRNs available.
 
-Choose COVID-19-IMMUNOLOGY from the modeling process' list available. 
+Choose COVID-19-IMMUNOLOGY from the modeling processes' list available. 
 
 Set the following parameters to star a modeling process:
 
@@ -224,6 +224,7 @@ Run the system, you should see the following initial menu:
 BioPatternsg
 
 1.- ENGLISH
+
 2.- ESPAÑOL
 
 Proceed as described in section 4 and to go deep in the use of the system proceed as we describe in [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin). 
