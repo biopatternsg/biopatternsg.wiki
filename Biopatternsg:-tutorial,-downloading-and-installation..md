@@ -2,11 +2,15 @@ Welcome to the biopatternsg wiki!
 
 # **Biopatternsg: Installation, execution and tutorial**
 
-Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 10. Java 8 or higher, and Prolog version 7.2.3 or higher are required. Here we describe the installation of prolog using apt, which implies the version 8.0.2. About Java, OpenJDK 11 has been used, which is the version that Debian 10 includes by default. If you are a Windows user, the following programs are recommended to access a server: 1) [PuTTY](https://www.putty.org/), to access the server in terminal mode and 2 ) [WinSCP](https://winscp.net/), to access the server in files explorer mode. Terminal mode is used in this guide. The explorer mode will allow you (from Windows) to access the different folders on the server in graphic mode.
+Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation described here was performed on a machine running Debian 12, Pyhton Python 3.11.2, Java 17 or higher, and Prolog version 9.0.4 or higher are required. Here we describe the installation of prolog using apt. About Java, OpenJDK 17 has been used, which is the default version for Debian 12. If you are a Windows user, the following programs are recommended to access a server:
 
-If you have access to our server then run the system and follow the [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing). The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first. Use section 3 of this wiki from the line "--> List the contents of the ..." to know how to track your experiments using the screen command.
+1) [PuTTY](https://www.putty.org/), to access the server in terminal mode and;
+2) [WinSCP](https://winscp.net/), to access the server in explorer mode. We use the terminal mode in this guide.
 
-If you are a developer, please follow the instructions at the end of this page. An example using NetBeans will show you how to get access to the code and run the system. We recommend to follow the instructions 1, 2, and 3, to be sure that everything is well configured.
+The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
+
+For developers:
+At the end of this page an example using NetBeans will show you how to get access to the code and run the system; please before that, follow the instructions 1, 2, 3 and 4, below, to be sure that everything is well configured and working.
 
 Steps for installing Biopatternsg:
 
@@ -23,9 +27,9 @@ Once the installation has finished, check your java version:
 $ java -version
 
 Output:
-openjdk version "11.0.9" 2020-10-20
-OpenJDK Runtime Environment (build 11.0.9+11-post-Debian-1deb10u1)
-OpenJDK 64-Bit Server VM (build 11.0.9+11-post-Debian-1deb10u1, mixed mode, sharin
+openjdk version "17.0.13" 2024-10-15
+OpenJDK Runtime Environment (build 17.0.13+11-Debian-2deb12u1)
+OpenJDK 64-Bit Server VM (build 17.0.13+11-Debian-2deb12u1, mixed mode, sharing)
 
 2. Prolog and JPL installation:
 
@@ -37,14 +41,14 @@ $ sudo apt-get install swi-prolog
 
 $ sudo apt-get install swi-prolog-java
 
-Edit the your ./.bashrc file, including the following lines (be sure that each export occupies only one line):
+Edit the your ./.bashrc file, to include the following lines (be sure that each export line occupies only one line):
 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:/usr/lib/swi-prolog/lib/:/usr/lib/swi-prolog/lib/x86_64-linux/
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-17-openjdk-amd64/lib/:/usr/lib/jvm/java-17-openjdk-amd64/lib/server/:/usr/lib/swi-prolog/lib/:usr/lib/swi-prolog/lib/x86_64-linux/
 
 export LD_PRELOAD=/usr/lib/swi-prolog/lib/x86_64-linux/libjpl.so
 
 3) Installing biopatternsg (git option):
-Since the modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but it must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
+Because a modeling process usually requires time and computational resources, we recommend running the system on a server. The system can be run on a personal computer, but we recommend one with at least 8GB of RAM and multicore processors.
 
 Make a directory named biopatternsg:
 
@@ -74,35 +78,90 @@ The output above means that you are already synchronized with the runnable versi
 
 $ ls -l
 
-It must shows something like: 
+It must shows something like:
 
  > biopatternsg.jar   % The system.
 
- > data		   % Folder containing the data required for the different experiments related to each GRN.
+ > data   % Folder containing the data required for the different experiments related to each GRN.
 
- > language	   % Texts messages used in the system's menus in different languages.	
+ > language   % Texts messages used in the system's menus in different languages.
 
- > lib		   % Libraries supporting the system.
+ > lib   % Libraries supporting the system.
 
- > minery	   % It will contain the models for each GRN and the models' integration for each one of these.
+ > minery   % It will contain the models for each GRN and the models' integration for each one of these.
 
  > README.TXT         % Includes this installation guide.
 
- > bioinformant_summarizer	% The Summarizer system that allows the processing of abstracts.
+ > bioinformant_summarizer % The Summarizer system that allows the processing of abstracts.
 
- > scripts		        % Scripts for the development of queries and the regulatory pathways searches.
+ > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
-Run the following command to track the terminal in which the system will run.
+Be sure of having python installed in your system; then set and activate a python virtual environment as we show below:
+
+$ cd $HOME
+$ mkdir envs
+$ cd envs
+$ python3 -m venv biopatternsg
+
+Run the following command to install the screen application (useful to track the modeling processes)
+
+$ sudo apt install screen
+
+Run the screen command to track the terminal in which biopatternsg will run.
 
 $ screen
 
-Run the system using the following command; then choose a language.
+Activate the biopatternsg' python virtual environment.
 
-$ java -jar biopatternsg.jar
+$ cd $HOME
+$ source envs/biopatternsg/bin/activate
 
-Proceed as described in [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing).
+4) Running a modeling process:
 
-Once your session has finished you can end the tracking of your terminal using Ctrl + d. If you want to leave your experiment running, then use the Ctrl + a + d keys. You can leave the server at that moment and later recover your session using screen -r.
+Biopatternsg includes two folders ("data" and "minery"),  to illustrate the modeling process and the kind of results
+that they produce. Going to the data folder we will see a folder named COVID_19, which contains different data settings for different modeling process for COVID-19; let's say we shoose  COVID-19-IMMUNOLOGY from them. Below are the files that we will see in data/COVID-19/COVID-19/-IMMUNOLOGY folder; it is important to know about them before we start a modeling process.
+
+a) COVID-19DNASeq: (optional). This file contains the DNA sequence of a gene, and it is used by the user to explore and offer homologs gene names when a modeling process starts. 
+
+b) COVID-19RegProm: This file contains the regulatory DNA sequence of a gene, and it is used by the system to explore transcription factors for it.
+In this example we are modelling a GRN (Gene Regulatory Network) for a disease, and transcription factors are not used for it, but normally they are.
+
+c) expert_objects.txt: This file contains the initial list of protein names and ligands, provided by the expert. These are the initial
+biological objects from where to start the modeling process.
+
+d) homologous: an optional list of homologs genes names.
+
+e) pubmed_IDsExp: an optional list of pubmed IDs to include.
+
+Run the biopatternsg system using the following command; then choose a language:
+
+(biopatternsg) $ java -Xmx4096m -jar biopatternsg.jar
+
+Choose COVID-19 from the network's list of GRNs available.
+
+Choose COVID-19-IMMUNOLOGY from the modeling process' list available. 
+
+Set the following parameters to star a modeling process:
+
+Regulatory region file name: COVID-19RegProm
+Confidence value for TFbind (0-100): 98
+Number of PDB objects (The amount of PDB objects that must be downloaded): 3
+Number of searching levels (Number of levels to build the network): 3
+Do you want to specify your own set of PubMed IDs? ..(Y/N): n
+Number of PubMed IDs for every pair of combined symbols: 10
+Only short names to combine and generate paired symbols... (Y/N): y
+
+The modeling process will start, and you will see something like this:
+
+**Searching complementary information for the objects indicated by the expert..
+ 
+search JAK.......
+search JAK3......
+
+At his point you can leave the modeling process running as it will spend some time before ending. 
+To leave your modeling process running, use the Ctrl + a + d keys. You can leave the server at that moment and later recover your session using screen -r. Once your session has finished you can end the tracking of your terminal using Ctrl + d.
+
+For details about the system and the way it works please can go to [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing).
 
 **In case you have problems running jpl:**
 
@@ -112,77 +171,23 @@ In you have install prolog manually then the lines to add to the .bashrc file ar
 
 export LD_PRELOAD=$SWI_PROLG_PATH/lib/swipl/lib/x86_64-linux/libjpl.so
 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:/usr/lib/jvm/java-11-openjdk-amd64/include:/usr/lib/jvm/java-11-openjdk-amd64/include/linux:$SWI_PROLOG_PATH/lib/swipl/lib:$SWI_PROLOG_PATH/lib/swipl/lib/x86_64-linux
-
-**-------------------------------**
-
-
-4) Installing biopatternsg (zip option):
-
-To install biopatterns, you only need to download it, unzip it and run it. Get access [to download the systems'](https://github.com/biopatternsg/biopatternsg/tree/runnable) zip file and use the CODE icon. Since modeling processes often require time and computational resources, it is recommended to run the system on a server. The system can be run on a personal computer, but it must be a well-resourced one. Machines with at least 8GB of RAM and latest generation processors are recommended.
-
-Unzip the system using the following command:
-
-$ unzip biopatternsg-runnable.zip
-
-Go to the biopatternsg-runnable folder and list its contents using the following command:
-
-$ ls -l
-
-The mentioned folder should contain the following items:
-
- > biopatternsg.jar   % The system.
-
- > data		   % Folder containing the data required for the different experiments related to each GRN.
-
- > language	   % Texts messages used in the system menus in different languages.	
-
- > lib		   % Libraries supporting the system.
-
- > minery		   % It will contain the models for each GRN and the models integration for each one of these.
-
- > README.TXT         % Includes this installation guide.
-
- > bioinformant_summarizer	% Summarizing system that allows the processing of abstracts.
-
- > scripts		        % scripts for the development of queries and regulatory pathways searches
-
-Run the following command to track the terminal in which the system will run.
-
-$ screen
-
-Run the system using the following command; then choose a language.
-$ java -jar biopatternsg.jar
-
-Proceed as described in [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing). 
-
-Once your session has finished you can end the tracking of your terminal using Ctrl + d. If you want to leave your experiment running, then use the Ctrl + a + d keys. You can leave the server at that moment and later recover your session using screen -r.
-
-**In case you have problems running jpl:**
-
-Your system's jpl.jar version probably will be newer than the version stored in the lib folder of the biopatternsg project. In case you have a problem with the jpl.jar versions, please copy your system's version to the lib project's folder, in order to change the biopatternsg jpl.jar. If the problem persist we recommend to install prolog manually using the steps described in: https://www.swi-prolog.org/build/unix.html. We recommend to use the github option. Be sure that the jpl tests are fine when you run the prolog's installation tests. Once the installation have finished copy the system's jpl.jar version to the projet's lib folder.
-
-In you have install prolog manually then the lines to add to the .bashrc file are slightly different. Let's say you have installed prolog at the folder SWI_PROLOG_PATH=/usr/local/swi-prolog/. Here the lines:
-
-export LD_PRELOAD=$SWI_PROLG_PATH/lib/swipl/lib/x86_64-linux/libjpl.so
-
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-11-openjdk-amd64/lib/:/usr/lib/jvm/java-11-openjdk-amd64/lib/server/:/usr/lib/jvm/java-11-openjdk-amd64/include:/usr/lib/jvm/java-11-openjdk-amd64/include/linux:$SWI_PROLOG_PATH/lib/swipl/lib:$SWI_PROLOG_PATH/lib/swipl/lib/x86_64-linux
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-17-openjdk-amd64/lib/:/usr/lib/jvm/java-17-openjdk-amd64/lib/server/:/usr/lib/jvm/java-11-openjdk-amd64/include:/usr/lib/jvm/java-11-openjdk-amd64/include/linux:$SWI_PROLOG_PATH/lib/swipl/lib:$SWI_PROLOG_PATH/lib/swipl/lib/x86_64-linux
 
 **-------------------------------**
 
 5) Running the system (using NetBeans).
 
-Follow the instructions 1, 2 and 3. They will ensure you that your machine is well configured to run the code in your framework; besides offering you the data and minery folders, required later to run the system properly using NetBeans.
+Please, follow the instructions given in 1, 2, 3 and 4. They will ensure you that your machine is well configured to run the code in your framework; besides offering you the data and minery folders, required later to run the system properly using NetBeans.
 
-Now, proceed to define your local version of the system's sources:
+Now, proceed to define your local version of the biopatternsg' system sources:
 
-Make a directory named biopatternsg:
+Make a directory named biopatternsg-nb:
 
-$ mkdir biopatternsg
+$ mkdir biopatternsg-nb
 
 Change to the biopatternsg directory:
 
-$ cd biopatternsg
+$ cd biopatternsg-nb
 
 Run the following commands:
 
@@ -192,9 +197,9 @@ $ git remote add origin https://github.com/biopatternsg/biopatternsg.git
 
 $ git pull origin master
 
-please, copy the local folders data and minery, from the local runnable branch, to the local master branch. This will offer you the data and the minery examples needed to run the system properly (see step 3).
+please, copy the local folders data and minery, from the biopatternsg folder, to the biopatternsg-nb folder. This will offer to you the data and the minery examples needed to run the system properly (see step 3 and 4).
 
-Open up the project.
+Open up netbeans and the project.
 
 If some jar files seems to be lost, please add them. Usually the jpl.jar and GSON.jar could require this step. You will locate those jars in the lib folder of the project.
 
@@ -211,4 +216,4 @@ BioPatternsg
 1.- ENGLISH
 2.- ESPAÑOL
 
-Proceed as described in [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin). 
+Proceed as described in section 4 and to go deep in the use of the system proceed as we describe in [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin). 
