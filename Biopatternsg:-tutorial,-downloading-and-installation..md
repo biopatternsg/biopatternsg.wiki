@@ -120,6 +120,10 @@ $ cd $HOME
 
 $ source envs/biopatternsg/bin/activate
 
+Install the following python packages: nltk, regex and tqdm
+
+(biopatternsg) $ pip install nltk, tqdm, regex
+
 4) Running a modeling process:
 
 Biopatternsg includes two folders ("data" and "minery"),  to illustrate the modeling process and the kind of results
