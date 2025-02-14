@@ -108,15 +108,28 @@ $ sudo apt install build-essential libssl-dev libffi-dev python3-dev
 
 $ sudo apt install -y python3-pip
 
+Here we use minianaconda to manage python virtual enviroments. 
+Therefore, procedd as follows to install minianconda.
+
+$ sudo apt install wget
+
+$ cd \$HOME
+
+$ mkdir -p ~/miniconda3
+
+$ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda3/miniconda.sh
+
+$ bash ~/miniconda3/miniconda.sh -b -u -p ~/miniconda3
+
+$ rm ~/miniconda3/miniconda.sh
+
 Then, we create the python virtual enviroment:
 
 $ cd \$HOME
 
-$ mkdir envs
+$ source miniconda/bin/activate
 
-$ cd envs
-
-$ python3 -m venv biopatternsg
+(base) $ conda create -n biopatternsg python=3.12
 
 Run the following command to install the screen application (useful to track the modeling processes)
 
@@ -128,13 +141,11 @@ $ screen
 
 Activate the biopatternsg' python virtual environment.
 
-$ cd $HOME
-
-$ source envs/biopatternsg/bin/activate
+(base) $ conda activate biopatternsg
 
 Install the following python packages: nltk, regex and tqdm
 
-(biopatternsg) $ pip install nltk, tqdm, regex
+(biopatternsg) $ pip3 install nltk regex tqdm
 
 4) Running a modeling process:
 
