@@ -100,16 +100,19 @@ It must shows something like:
 
  > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
+
+Run the following command to install the screen application (useful to track the modeling processes)
+
+$ sudo apt install screen
+
 Be sure of having python installed in your system; then set and activate a python virtual environment as we show below:
 
 The following packages ensure a robust environment for python.
 
 $ sudo apt install build-essential libssl-dev libffi-dev python3-dev
 
-$ sudo apt install -y python3-pip
-
 Here we use minianaconda to manage python virtual enviroments; please 
-procedd as follows to install it.
+proceed as follows to install it.
 
 $ sudo apt install wget
 
@@ -123,19 +126,7 @@ $ bash ~/miniconda3/miniconda.sh -b -u -p ~/miniconda3
 
 $ rm ~/miniconda3/miniconda.sh
 
-Then, we create the python virtual enviroment:
-
-$ cd \$HOME
-
-$ source miniconda/bin/activate
-
-(base) $ conda create -n biopatternsg python=3.12
-
-Run the following command to install the screen application (useful to track the modeling processes)
-
-$ sudo apt install screen
-
-Run the screen command to track the terminal in which biopatternsg will run.
+Run the screen command to track a modeling process.
 
 $ screen
 
