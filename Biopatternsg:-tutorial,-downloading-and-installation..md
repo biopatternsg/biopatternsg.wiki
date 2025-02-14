@@ -39,6 +39,8 @@ Get access as root or use the sudo command, and run the following commands:
 
 $ sudo apt-get update
 
+$ sudo apt -y upgrade
+
 $ sudo apt-get install swi-prolog
 
 $ sudo apt-get install swi-prolog-java
@@ -99,6 +101,14 @@ It must shows something like:
  > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
 Be sure of having python installed in your system; then set and activate a python virtual environment as we show below:
+
+The following packages ensure a robust environment for python.
+
+$ sudo apt install build-essential libssl-dev libffi-dev python3-dev
+
+$ sudo apt install -y python3-pip
+
+Then, we create the python virtual enviroment:
 
 $ cd \$HOME
 
