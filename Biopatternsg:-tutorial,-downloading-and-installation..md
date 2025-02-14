@@ -108,8 +108,8 @@ $ sudo apt install build-essential libssl-dev libffi-dev python3-dev
 
 $ sudo apt install -y python3-pip
 
-Here we use minianaconda to manage python virtual enviroments. 
-Therefore, procedd as follows to install minianconda.
+Here we use minianaconda to manage python virtual enviroments; please 
+procedd as follows to install it.
 
 $ sudo apt install wget
 
