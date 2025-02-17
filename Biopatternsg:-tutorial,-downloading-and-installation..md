@@ -16,7 +16,8 @@ At the end of this page an example using NetBeans will show you how to get acces
 
 Steps for installing Biopatternsg:
 
-1. Java installation.
+1. Java installation:
+====================
 
 Get access as root or use the sudo command, and run the following commands:
 
@@ -33,7 +34,9 @@ openjdk version "17.0.13" 2024-10-15
 OpenJDK Runtime Environment (build 17.0.13+11-Debian-2deb12u1)
 OpenJDK 64-Bit Server VM (build 17.0.13+11-Debian-2deb12u1, mixed mode, sharing)
 
+
 2. Prolog and JPL installation:
+==============================
 
 Get access as root or use the sudo command, and run the following commands:
 
@@ -51,7 +54,10 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-17-openjdk-amd64/lib/:
 
 export LD_PRELOAD=/usr/lib/swi-prolog/lib/x86_64-linux/libjpl.so
 
+
 3) Installing biopatternsg (git option):
+=======================================
+
 Because a modeling process usually requires time and computational resources, we recommend running the system on a server. The system can be run on a personal computer, but we recommend one with at least 8GB of RAM and multicore processors.
 
 Make a directory named biopatternsg:
@@ -138,7 +144,9 @@ Install the following python packages: nltk, regex and tqdm
 
 (biopatternsg) $ pip3 install nltk regex tqdm
 
+
 4) Running a modeling process:
+=============================
 
 Biopatternsg includes two folders ("data" and "minery"),  to illustrate the modeling process and the kind of results
 that they produce. Going to the data folder we will see a folder named COVID_19, which contains different data settings for different modeling process for COVID-19; let's say we shoose  COVID-19-IMMUNOLOGY from them. Below are the files that we will see in the data/COVID-19/COVID-19-IMMUNOLOGY folder; it is important to know about them before we start a modeling process.
@@ -205,9 +213,10 @@ export LD_PRELOAD=$SWI_PROLG_PATH/lib/swipl/lib/x86_64-linux/libjpl.so
 
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-17-openjdk-amd64/lib/:/usr/lib/jvm/java-17-openjdk-amd64/lib/server/:/usr/lib/jvm/java-11-openjdk-amd64/include:/usr/lib/jvm/java-11-openjdk-amd64/include/linux:$SWI_PROLOG_PATH/lib/swipl/lib:$SWI_PROLOG_PATH/lib/swipl/lib/x86_64-linux
 
-**-------------------------------**
 
-5) Running the system (using NetBeans).
+
+5) Running the system (using NetBeans):
+======================================
 
 Please, follow the instructions given in 1, 2, 3 and 4. They will ensure you that your machine is well configured to run the code in your framework; besides offering you the data and minery folders, required later to run the system properly using NetBeans.
 
