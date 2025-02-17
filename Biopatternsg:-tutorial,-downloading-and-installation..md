@@ -16,6 +16,7 @@ At the end of this page an example using NetBeans will show you how to get acces
 
 Steps for installing Biopatternsg:
 
+
 1. Java installation:
 
 ====================
@@ -34,6 +35,7 @@ Output:
 openjdk version "17.0.13" 2024-10-15
 OpenJDK Runtime Environment (build 17.0.13+11-Debian-2deb12u1)
 OpenJDK 64-Bit Server VM (build 17.0.13+11-Debian-2deb12u1, mixed mode, sharing)
+
 
 
 2. Prolog and JPL installation:
@@ -55,6 +57,7 @@ Edit the your ./.bashrc file, to include the following lines (be sure that each 
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-17-openjdk-amd64/lib/:/usr/lib/jvm/java-17-openjdk-amd64/lib/server/:/usr/lib/swi-prolog/lib/:usr/lib/swi-prolog/lib/x86_64-linux/
 
 export LD_PRELOAD=/usr/lib/swi-prolog/lib/x86_64-linux/libjpl.so
+
 
 
 3) Installing biopatternsg (git option):
@@ -146,6 +149,7 @@ Activate the biopatternsg' python virtual environment.
 Install the following python packages: nltk, regex and tqdm
 
 (biopatternsg) $ pip3 install nltk regex tqdm
+
 
 
 4) Running a modeling process:
