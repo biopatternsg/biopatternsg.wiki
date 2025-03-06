@@ -4,7 +4,7 @@ Welcome to the biopatternsg wiki!
 
 Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation that we explains here runs on a machine with Linux Debian 12, Pyhton Python 3.11.2, Java 17, and Prolog version 9.0.4.
 
-If you are a Windows user, the following programs are recommended to access a server:
+If you are a Windows user, use the following programs to access a server:
 
 1) [PuTTY](https://www.putty.org/), to access the server in a terminal mode and;
 2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. We use the terminal mode in this guide.
