@@ -17,7 +17,7 @@ Go directly to the section 4 of this guide (Sections 3 and 4 are for the install
 For developers:
 At the end of this guide an example using NetBeans will show you how to get access to the code and run the system; please before that, follow the instructions below, to be sure that everything is well configured and working.
 
-The Section 3 and 4 below, describes how to run the system but prolog, java, miniconda and the screen command must be installed first.
+The Section 5 and 6 below, describes how to run the system but prolog, java, miniconda and the screen command must be installed first.
 
 
 
@@ -91,13 +91,17 @@ $ sudo apt install screen
 
 Because a modeling process usually requires time and computational resources, we recommend running the system on a server. The system can be run on a personal computer, but we recommend one with at least 8GB of RAM and multicore processors.
 
+In case you do not have git installed.
+
+$ sudo apt install git
+
 Make a directory named biopatternsg:
 
-$ mkdir biopatternsg
+$ mkdir ~/biopatternsg
 
 Change to the biopatternsg directory:
 
-$ cd biopatternsg
+$ cd ~/biopatternsg
 
 Run the following commands:
 
@@ -138,7 +142,7 @@ It must shows something like:
  > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
 
-5) Creating a python virtual environment for biopatternsg execution:
+5) Creating a python virtual environment for the biopatternsg execution:
 =============================
 
 
@@ -162,7 +166,7 @@ Install the following python packages: nltk, regex and tqdm
 
 At this point you are ready to run and track a modelling process... 
 
-4) Running a modeling process:
+6) Running a modeling process:
 
 =========================
 
@@ -232,7 +236,7 @@ To leave your modeling process running, use the Ctrl + a + d keys. You can leave
 
 For details about the system and the way it works, please go to [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing).
 
-**In case you have problems running jpl:**
+**In case you have problems when you are running jpl:**
 
 Your system's jpl.jar version probably will be newer than the version stored in the lib folder of the biopatternsg project. In case you have a problem with the jpl.jar versions, please copy your system's version to the lib project's folder, in order to change the biopatternsg jpl.jar. If the problem persist we recommend to install prolog manually using the steps described in: https://www.swi-prolog.org/build/unix.html. We recommend to use the github option. Be sure that the jpl tests are fine when you run the prolog's installation tests. Once the installation have finished copy the system's jpl.jar version to the projet's lib folder.
 
@@ -244,7 +248,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$
 
 
 
-5) Running the system (using NetBeans):
+7) Running the system (using NetBeans):
 
 =================================
 
