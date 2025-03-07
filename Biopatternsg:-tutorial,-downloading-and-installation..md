@@ -17,8 +17,6 @@ Go directly to the section 4 of this guide (Sections 1, 2 and 3, are for the adm
 For developers:
 At the end of this guide an example using NetBeans will show you how to get access to the code and run the system; please before that, follow the instructions below, to be sure that everything is well configured and working.
 
-The Section 5 and 6 below, describes how to run the system but prolog, java, miniconda and the screen command must be installed first.
-
 
 
 1. Java installation:
