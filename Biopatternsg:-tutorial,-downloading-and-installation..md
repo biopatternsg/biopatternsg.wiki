@@ -66,9 +66,22 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$
 
 export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME/lib/server/libjvm.so
 
-3) Installing miniconda and screen:
+Run the following command to install the screen application (useful to track the modeling processes)
 
-Here we use minianaconda to manage python virtual enviroments; please proceed as follows.
+$ sudo apt install screen
+
+The following packages ensure a robust environment for python for software development.
+
+$ sudo apt install build-essential libssl-dev libffi-dev python3-dev
+
+In case you do not have git installed.
+
+$ sudo apt install git
+
+
+3) Installing miniconda:
+
+Here we use mininaconda to manage python virtual enviroments; please proceed as follows.
 
 $ sudo apt install wget
 
@@ -82,11 +95,6 @@ $ bash ~/miniconda/miniconda.sh -b -u -p ~/miniconda
 
 $ rm ~/miniconda/miniconda.sh
 
-Run the following command to install the screen application (useful to track the modeling processes)
-
-$ sudo apt install screen
-
-
 
 4) Installing biopatternsg (git option):
 
@@ -94,9 +102,6 @@ $ sudo apt install screen
 
 Because a modeling process usually requires time and computational resources, we recommend running the system on a server. The system can be run on a personal computer, but we recommend one with at least 8GB of RAM and multicore processors.
 
-In case you do not have git installed.
-
-$ sudo apt install git
 
 Make a directory named biopatternsg:
 
@@ -149,10 +154,6 @@ It must shows something like:
 
 =============================
 
-
-The following packages ensure a robust environment for python for software development.
-
-$ sudo apt install build-essential libssl-dev libffi-dev python3-dev
 
 Activate the miniconda's base python virtual environment.
 
@@ -265,7 +266,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$
 
 =================================
 
-Please, follow the instructions given in 1, 2, 3 and 4. They will ensure you that your machine is well configured to run the code in your framework; besides offering you the data and minery folders, required later to run the system properly using NetBeans.
+Please, follow the instructions given above. They will ensure you that your machine is well configured to run the code in your framework; besides offering you the data and minery folders, required later to run the system properly using NetBeans.
 
 Now, proceed to define your local version of the biopatternsg' system sources:
 
