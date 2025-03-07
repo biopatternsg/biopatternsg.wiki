@@ -17,11 +17,9 @@ Go directly to the section 4 of this guide (Sections 3 and 4 are for the install
 For developers:
 At the end of this guide an example using NetBeans will show you how to get access to the code and run the system; please before that, follow the instructions below, to be sure that everything is well configured and working.
 
-The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
+The Section 3 and 4 below, describes how to run the system but prolog, java, miniconda and the screen command must be installed first.
 
-================================
 
-Steps for installing Biopatternsg:
 
 1. Java installation:
 
@@ -63,9 +61,31 @@ Edit the your ./.bashrc file, to include the following lines (be sure that each 
 export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
 export SWI_PROLOG_HOME=/usr/lib/swi-prolog
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$SWI_PROLOG_HOME/lib/:$SWI_PROLOG_HOME/lib/x86_64-linux/
-export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME
+export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME/lib/server/libjvm.so
 
-3) Installing biopatternsg (git option):
+3) Installing miniconda and screen:
+
+Here we use minianaconda to manage python virtual enviroments; please proceed as follows.
+
+$ sudo apt install wget
+
+$ cd \$HOME
+
+$ mkdir -p ~/miniconda
+
+$ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda/miniconda.sh
+
+$ bash ~/miniconda/miniconda.sh -b -u -p ~/miniconda
+
+$ rm ~/miniconda/miniconda.sh
+
+Run the following command to install the screen application (useful to track the modeling processes)
+
+$ sudo apt install screen
+
+
+
+4) Installing biopatternsg (git option):
 
 =============================
 
