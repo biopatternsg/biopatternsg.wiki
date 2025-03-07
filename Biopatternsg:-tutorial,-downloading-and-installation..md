@@ -138,34 +138,13 @@ It must shows something like:
  > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
 
-Run the following command to install the screen application (useful to track the modeling processes)
+5) Creating a python virtual environment for biopatternsg execution:
+=============================
 
-$ sudo apt install screen
 
-Be sure of having python installed in your system; then set and activate a python virtual environment as we show below:
-
-The following packages ensure a robust environment for python.
+The following packages ensure a robust environment for python for software development.
 
 $ sudo apt install build-essential libssl-dev libffi-dev python3-dev
-
-Here we use minianaconda to manage python virtual enviroments; please 
-proceed as follows to install it.
-
-$ sudo apt install wget
-
-$ cd \$HOME
-
-$ mkdir -p ~/miniconda
-
-$ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda/miniconda.sh
-
-$ bash ~/miniconda/miniconda.sh -b -u -p ~/miniconda
-
-$ rm ~/miniconda/miniconda.sh
-
-Run the screen command to track a modeling process.
-
-$ screen
 
 Activate the miniconda's base python virtual environment.
 
@@ -204,6 +183,10 @@ e) pubmed_IDsExp: an optional list of pubmed IDs to include.
 
 =========================
 Let's run a modelling process:
+
+Activate an screen sesion to track your experiment.
+
+$ screen
 
 Be sure that you are in the biopatternsg folder:
 
@@ -253,11 +236,11 @@ For details about the system and the way it works, please go to [the researcher'
 
 Your system's jpl.jar version probably will be newer than the version stored in the lib folder of the biopatternsg project. In case you have a problem with the jpl.jar versions, please copy your system's version to the lib project's folder, in order to change the biopatternsg jpl.jar. If the problem persist we recommend to install prolog manually using the steps described in: https://www.swi-prolog.org/build/unix.html. We recommend to use the github option. Be sure that the jpl tests are fine when you run the prolog's installation tests. Once the installation have finished copy the system's jpl.jar version to the projet's lib folder.
 
-In you have install prolog manually then the lines to add to the .bashrc file are slightly different. Let's say you have installed prolog at the folder SWI_PROLOG_PATH=/usr/local/swi-prolog/. Here the lines:
+In you have install prolog manually then the lines to add to the .bashrc file are slightly different. Let's say you have installed prolog at the folder SWI_PROLOG_HOME=/usr/local/swi-prolog/. Here the lines:
 
-export LD_PRELOAD=$SWI_PROLG_PATH/lib/swipl/lib/x86_64-linux/libjpl.so
+export LD_PRELOAD=$SWI_PROLG_HOME/lib/swipl/lib/x86_64-linux/libjpl.so
 
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-17-openjdk-amd64/lib/:/usr/lib/jvm/java-17-openjdk-amd64/lib/server/:/usr/lib/jvm/java-11-openjdk-amd64/include:/usr/lib/jvm/java-11-openjdk-amd64/include/linux:$SWI_PROLOG_PATH/lib/swipl/lib:$SWI_PROLOG_PATH/lib/swipl/lib/x86_64-linux
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$JAVA_HOME/include:$JAVA_HOME/include/linux:$SWI_PROLOG_HOME/lib/swipl/lib:$SWI_PROLOG_HOME/lib/swipl/lib/x86_64-linux
 
 
 
