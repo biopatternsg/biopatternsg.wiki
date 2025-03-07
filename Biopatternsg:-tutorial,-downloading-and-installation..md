@@ -10,7 +10,7 @@ If you are a Windows user and you have access to a server running biopatternsg, 
 
 2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. Useful to explore your data in the server.
 
-Go directly to the section 4 of this guide (Sections 3 and 4 are for the installation of the server)
+Go directly to the section 4 of this guide (Sections 1, 2 and 3, are for the administrator of the system)
 
 ================================
 
@@ -23,7 +23,7 @@ The Section 5 and 6 below, describes how to run the system but prolog, java, min
 
 1. Java installation:
 
-==============================================
+========================================================
 
 Get access as root or use the sudo command, and run the following commands:
 
@@ -44,7 +44,7 @@ OpenJDK 64-Bit Server VM (build 17.0.13+11-Debian-2deb12u1, mixed mode, sharing)
 
 2. Prolog and JPL:
 
-==============================================
+========================================================
 
 Get access as root or use the sudo command, and run the following commands:
 
@@ -57,24 +57,10 @@ $ sudo apt-get install swi-prolog
 $ sudo apt-get install swi-prolog-java
 
 
-3. Setting the bashrc:
 
-==============================================
+3) Installing Python's packages, wget, git and the screen command:
 
-Edit the your ./.bashrc file, to include the following lines (be sure that each export line occupies only one line):
-
-export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
-
-export SWI_PROLOG_HOME=/usr/lib/swi-prolog
-
-export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$SWI_PROLOG_HOME/lib/:$SWI_PROLOG_HOME/lib/x86_64-linux/
-
-export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME/lib/server/libjvm.so
-
-
-4) Installing Python's packages, wget, git and the screen command:
-
-==============================================
+========================================================
 
 Run the following command to install the screen application (useful to track the modeling processes)
 
@@ -93,8 +79,29 @@ In case you do not have wget installed.
 $ sudo apt install wget
 
 
+
+4. Setting the bashrc:
+
+========================================================
+
+Check where java and prolog are located, and set JAVA_HOME and JAVA_HOME as we show below.
+
+Edit the your ./.bashrc file, to include the following lines (be sure that each export line occupies only one line):
+
+export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+
+export SWI_PROLOG_HOME=/usr/lib/swi-prolog
+
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$SWI_PROLOG_HOME/lib/:$SWI_PROLOG_HOME/lib/x86_64-linux/
+
+export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME/lib/server/libjvm.so
+
+
+
+
 5) Installing miniconda:
-==============================================
+
+========================================================
 
 Here we use miniconda to manage python virtual environments; please proceed as follows.
 
@@ -111,7 +118,7 @@ $ rm ~/miniconda/miniconda.sh
 
 6) Getting biopatternsg from GitHub:
 
-==============================================
+========================================================
 
 Because a modeling process usually requires time and computational resources, we recommend running the system on a server. The system can be run on a personal computer, but we recommend one with at least 8GB of RAM and multicore processors.
 
@@ -164,7 +171,7 @@ It must shows something like:
 
 7) Creating a python virtual environment for the biopatternsg execution:
 
-==============================================
+========================================================
 
 
 Activate the miniconda's base python virtual environment.
@@ -188,9 +195,10 @@ Install the following python packages: nltk, regex and tqdm
 
 At this point you are ready to run and track a modelling process... 
 
+
 8) Running a modeling process:
 
-=========================
+========================================================
 
 Biopatternsg includes two folders ("data" and "minery"),  to illustrate the modeling process and the kind of results
 that they produce. Going to the data folder we will see a folder named COVID_19, which contains different data settings for different modeling process for COVID-19; let's say we shoose  COVID-19-IMMUNOLOGY from them. Below are the files that we will see in the data/COVID-19/COVID-19-IMMUNOLOGY folder; it is important to know about them before we start a modeling process.
@@ -207,7 +215,7 @@ d) homologous: an optional list of homologs genes names.
 
 e) pubmed_IDsExp: an optional list of pubmed IDs to include.
 
-=========================
+
 Let's run a modelling process:
 
 Activate an screen session to track your experiment.
@@ -276,7 +284,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$
 
 9) Running the system (using NetBeans):
 
-=================================
+========================================================
 
 Please, follow the instructions given above. They will ensure you that your machine is well configured to run the code in your framework; besides offering you the data and minery folders, required later to run the system properly using NetBeans.
 
