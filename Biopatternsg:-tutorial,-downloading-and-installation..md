@@ -6,9 +6,9 @@ Biopatterns runs on Linux environments so far, but once installed on a server, i
 
 If you are a Windows user and you have access to a server running biopatternsg, use the following programs to get access and run modelling processes:
 
-1) Open up a terminal using the cmd command, and then, open up a secure shell terminal using the ssh the command.
+1) Open up a terminal using the cmd command, and then, open up a secure shell terminal using the ssh command.
 
-2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. We use the terminal mode in this guide.
+2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. Useful to explore your data in the server.
 
 Go directly to the section 4 of this guide (Sections 3 and 4 are for the inetallation of the server)
 
