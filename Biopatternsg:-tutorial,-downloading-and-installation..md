@@ -146,6 +146,7 @@ It must shows something like:
 
 
 5) Creating a python virtual environment for the biopatternsg execution:
+
 =============================
 
 
@@ -169,7 +170,8 @@ Install the following python packages: nltk, regex and tqdm
 
 (biopatternsg) $ conda deactivate
 
-(base) $ deactivate
+(base) $ conda deactivate
+
 
 At this point you are ready to run and track a modelling process... 
 
@@ -199,7 +201,7 @@ Activate an screen session to track your experiment.
 
 $ screen
 
-Be sure that you are in the biopatternsg's python enviroment folder:
+Activate biopatternsg's python virtual enviroment folder:
 
 $ cd ~/tools/biopatternsg
 
