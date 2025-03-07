@@ -59,7 +59,7 @@ $ sudo apt-get install swi-prolog-java
 
 
 
-3) Installing Python's packages, wget, git and the screen command:
+3) Installing Python packages, wget, git and the screen command:
 
 ========================================================
 
@@ -82,7 +82,7 @@ $ sudo apt install wget
 
 
 
-4. Setting the bashrc:
+4. Setting the bashrc file:
 
 ========================================================
 
@@ -171,7 +171,7 @@ It must shows something like:
  > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
 
-7) Creating a python virtual environment for the biopatternsg execution:
+7) Creating a python virtual environment:
 
 ========================================================
 
