@@ -157,7 +157,7 @@ Activate the miniconda's base python virtual environment.
 
 $ source ~/miniconda/bin/activate
 
-Create and activate the biopatternsg python virtual environment.
+Create the biopatternsg python virtual environment.
 
 (base) $ conda create -n biopatternsg python=3.12
 
@@ -166,6 +166,10 @@ Create and activate the biopatternsg python virtual environment.
 Install the following python packages: nltk, regex and tqdm
 
 (biopatternsg) $ pip3 install nltk regex tqdm
+
+(biopatternsg) $ conda deactivate
+
+(base) $ deactivate
 
 At this point you are ready to run and track a modelling process... 
 
@@ -191,13 +195,17 @@ e) pubmed_IDsExp: an optional list of pubmed IDs to include.
 =========================
 Let's run a modelling process:
 
-Activate an screen sesion to track your experiment.
+Activate an screen session to track your experiment.
 
 $ screen
 
-Be sure that you are in the biopatternsg folder:
+Be sure that you are in the biopatternsg's python enviroment folder:
 
 $ cd ~/tools/biopatternsg
+
+$ source ~/miniconda/bin/activate
+
+(base) $ conda activate biopatternsg
 
 Run the biopatternsg system using the following command; then choose a language:
 
