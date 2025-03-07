@@ -100,11 +100,11 @@ $ sudo apt install git
 
 Make a directory named biopatternsg:
 
-$ mkdir ~/biopatternsg
+$ mkdir -p ~/tools/biopatternsg
 
 Change to the biopatternsg directory:
 
-$ cd ~/biopatternsg
+$ cd ~/tools/biopatternsg
 
 Run the following commands:
 
