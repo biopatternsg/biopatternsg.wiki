@@ -130,19 +130,25 @@ $ sudo apt install wget
 
 $ cd \$HOME
 
-$ mkdir -p ~/miniconda3
+$ mkdir -p ~/miniconda
 
-$ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda3/miniconda.sh
+$ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda/miniconda.sh
 
-$ bash ~/miniconda3/miniconda.sh -b -u -p ~/miniconda3
+$ bash ~/miniconda/miniconda.sh -b -u -p ~/miniconda
 
-$ rm ~/miniconda3/miniconda.sh
+$ rm ~/miniconda/miniconda.sh
 
 Run the screen command to track a modeling process.
 
 $ screen
 
-Activate the biopatternsg' python virtual environment.
+Activate the miniconda's base python virtual environment.
+
+$ source ~/miniconda/bin/activate
+
+Create and activate the biopatternsg python virtual environment.
+
+(base) $ conda create -n biopatternsg python=3.12
 
 (base) $ conda activate biopatternsg
 
@@ -150,7 +156,7 @@ Install the following python packages: nltk, regex and tqdm
 
 (biopatternsg) $ pip3 install nltk regex tqdm
 
-
+At this point you are ready to run and track a modelling process... 
 
 4) Running a modeling process:
 
@@ -170,6 +176,13 @@ biological objects from where to start the modeling process.
 d) homologous: an optional list of homologs genes names.
 
 e) pubmed_IDsExp: an optional list of pubmed IDs to include.
+
+=========================
+Let's run a modelling process:
+
+Be sure that you are in the biopatternsg folder:
+
+$ cd ~/tools/biopatternsg
 
 Run the biopatternsg system using the following command; then choose a language:
 
