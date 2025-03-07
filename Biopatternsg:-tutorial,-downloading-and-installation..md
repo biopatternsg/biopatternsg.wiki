@@ -19,6 +19,7 @@ At the end of this guide an example using NetBeans will show you how to get acce
 
 
 
+========================================================
 
 1. Java installation:
 
@@ -42,6 +43,8 @@ OpenJDK 64-Bit Server VM (build 17.0.13+11-Debian-2deb12u1, mixed mode, sharing)
 
 
 
+========================================================
+
 2. Prolog and JPL:
 
 ========================================================
@@ -58,6 +61,7 @@ $ sudo apt-get install swi-prolog-java
 
 
 
+========================================================
 
 3) Installing Python packages, wget, git and the screen command:
 
@@ -81,6 +85,7 @@ $ sudo apt install wget
 
 
 
+========================================================
 
 4. Setting the bashrc file:
 
@@ -100,6 +105,7 @@ export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME/lib/ser
 
 
 
+========================================================
 
 5) Installing miniconda:
 
@@ -117,6 +123,8 @@ $ bash ~/miniconda/miniconda.sh -b -u -p ~/miniconda
 
 $ rm ~/miniconda/miniconda.sh
 
+
+========================================================
 
 6) Getting biopatternsg from GitHub:
 
@@ -171,6 +179,8 @@ It must shows something like:
  > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
 
+========================================================
+
 7) Creating a python virtual environment:
 
 ========================================================
@@ -197,6 +207,8 @@ Install the following python packages: nltk, regex and tqdm
 
 At this point you are ready to run and track a modelling process... 
 
+
+========================================================
 
 8) Running a modeling process:
 
@@ -283,6 +295,8 @@ export LD_PRELOAD=$SWI_PROLG_HOME/lib/swipl/lib/x86_64-linux/libjpl.so
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$JAVA_HOME/include:$JAVA_HOME/include/linux:$SWI_PROLOG_HOME/lib/swipl/lib:$SWI_PROLOG_HOME/lib/swipl/lib/x86_64-linux
 
 
+
+========================================================
 
 9) Running the system (using NetBeans):
 
