@@ -59,8 +59,11 @@ $ sudo apt-get install swi-prolog-java
 Edit the your ./.bashrc file, to include the following lines (be sure that each export line occupies only one line):
 
 export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
+
 export SWI_PROLOG_HOME=/usr/lib/swi-prolog
+
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$SWI_PROLOG_HOME/lib/:$SWI_PROLOG_HOME/lib/x86_64-linux/
+
 export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME/lib/server/libjvm.so
 
 3) Installing miniconda and screen:
