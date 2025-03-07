@@ -23,7 +23,7 @@ The Section 5 and 6 below, describes how to run the system but prolog, java, min
 
 1. Java installation:
 
-================
+==============================================
 
 Get access as root or use the sudo command, and run the following commands:
 
@@ -42,9 +42,9 @@ OpenJDK 64-Bit Server VM (build 17.0.13+11-Debian-2deb12u1, mixed mode, sharing)
 
 
 
-2. Prolog and JPL installation:
+2. Prolog and JPL:
 
-=========================
+==============================================
 
 Get access as root or use the sudo command, and run the following commands:
 
@@ -56,6 +56,11 @@ $ sudo apt-get install swi-prolog
 
 $ sudo apt-get install swi-prolog-java
 
+
+3. Setting the bashrc:
+
+==============================================
+
 Edit the your ./.bashrc file, to include the following lines (be sure that each export line occupies only one line):
 
 export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64
@@ -65,6 +70,11 @@ export SWI_PROLOG_HOME=/usr/lib/swi-prolog
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$SWI_PROLOG_HOME/lib/:$SWI_PROLOG_HOME/lib/x86_64-linux/
 
 export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME/lib/server/libjvm.so
+
+
+4) Installing Python's packages, wget, git and the screen command:
+
+==============================================
 
 Run the following command to install the screen application (useful to track the modeling processes)
 
@@ -78,12 +88,15 @@ In case you do not have git installed.
 
 $ sudo apt install git
 
-
-3) Installing miniconda:
-
-Here we use mininaconda to manage python virtual enviroments; please proceed as follows.
+In case you do not have wget installed.
 
 $ sudo apt install wget
+
+
+5) Installing miniconda:
+==============================================
+
+Here we use miniconda to manage python virtual environments; please proceed as follows.
 
 $ cd \$HOME
 
@@ -96,12 +109,11 @@ $ bash ~/miniconda/miniconda.sh -b -u -p ~/miniconda
 $ rm ~/miniconda/miniconda.sh
 
 
-4) Installing biopatternsg (git option):
+6) Getting biopatternsg from GitHub:
 
-=============================
+==============================================
 
 Because a modeling process usually requires time and computational resources, we recommend running the system on a server. The system can be run on a personal computer, but we recommend one with at least 8GB of RAM and multicore processors.
-
 
 Make a directory named biopatternsg:
 
@@ -150,9 +162,9 @@ It must shows something like:
  > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
 
-5) Creating a python virtual environment for the biopatternsg execution:
+7) Creating a python virtual environment for the biopatternsg execution:
 
-=============================
+==============================================
 
 
 Activate the miniconda's base python virtual environment.
@@ -176,7 +188,7 @@ Install the following python packages: nltk, regex and tqdm
 
 At this point you are ready to run and track a modelling process... 
 
-6) Running a modeling process:
+8) Running a modeling process:
 
 =========================
 
@@ -262,7 +274,7 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$
 
 
 
-7) Running the system (using NetBeans):
+9) Running the system (using NetBeans):
 
 =================================
 
