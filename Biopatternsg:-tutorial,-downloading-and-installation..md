@@ -10,12 +10,12 @@ If you are a Windows user and you have access to a server running biopatternsg, 
 
 2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. Useful to explore your data in the server.
 
-Go directly to the section 4 of this guide (Sections 3 and 4 are for the inetallation of the server)
+Go directly to the section 4 of this guide (Sections 3 and 4 are for the installation of the server)
 
 ================================
 
 For developers:
-At the end of this page an example using NetBeans will show you how to get access to the code and run the system; please before that, follow the instructions 1, 2, 3 and 4, below, to be sure that everything is well configured and working.
+At the end of this guide an example using NetBeans will show you how to get access to the code and run the system; please before that, follow the instructions below, to be sure that everything is well configured and working.
 
 The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
 
@@ -59,6 +59,8 @@ $ sudo apt-get install swi-prolog
 $ sudo apt-get install swi-prolog-java
 
 Edit the your ./.bashrc file, to include the following lines (be sure that each export line occupies only one line):
+
+export J
 
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-17-openjdk-amd64/lib/:/usr/lib/jvm/java-17-openjdk-amd64/lib/server/:/usr/lib/swi-prolog/lib/:usr/lib/swi-prolog/lib/x86_64-linux/
 
