@@ -19,6 +19,7 @@ At the end of this guide an example using NetBeans will show you how to get acce
 
 
 
+
 1. Java installation:
 
 ========================================================
@@ -40,6 +41,7 @@ OpenJDK 64-Bit Server VM (build 17.0.13+11-Debian-2deb12u1, mixed mode, sharing)
 
 
 
+
 2. Prolog and JPL:
 
 ========================================================
@@ -53,6 +55,7 @@ $ sudo apt -y upgrade
 $ sudo apt-get install swi-prolog
 
 $ sudo apt-get install swi-prolog-java
+
 
 
 
@@ -78,11 +81,12 @@ $ sudo apt install wget
 
 
 
+
 4. Setting the bashrc:
 
 ========================================================
 
-Check where java and prolog are located, and set JAVA_HOME and JAVA_HOME as we show below.
+Check where java and prolog are located, and set JAVA_HOME and SWI_PROLOG_HOME as we show below.
 
 Edit the your ./.bashrc file, to include the following lines (be sure that each export line occupies only one line):
 
