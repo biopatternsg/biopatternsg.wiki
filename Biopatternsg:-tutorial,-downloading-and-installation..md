@@ -2,20 +2,26 @@ Welcome to the biopatternsg wiki!
 
 # **Biopatternsg: Installation, execution and tutorial**
 
-Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation that we explains here runs on a machine with Linux Debian 12, Pyhton Python 3.11.2, Java 17, and Prolog version 9.0.4.
+Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation that we explains here runs on a machine with Linux Debian 12, Python Python 3.11.2, Java 17, and Prolog version 9.0.4.
 
-If you are a Windows user, use the following programs to access a server:
+If you are a Windows user and you have access to a server running biopatternsg, use the following programs to get access and run modelling processes:
 
-1) [PuTTY](https://www.putty.org/), to access the server in a terminal mode and;
+1) Open up a terminal using the cmd command, and then, open up a secure shell terminal using the ssh the command.
+
 2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. We use the terminal mode in this guide.
 
-The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
+Go directly to the section 4 of this guide (Sections 3 and 4 are for the inetallation of the server)
+
+================================
 
 For developers:
 At the end of this page an example using NetBeans will show you how to get access to the code and run the system; please before that, follow the instructions 1, 2, 3 and 4, below, to be sure that everything is well configured and working.
 
-Steps for installing Biopatternsg:
+The Section 3 and 4 below, describes how to run the system but prolog and java must be correctly installed first.
 
+================================
+
+Steps for installing Biopatternsg:
 
 1. Java installation:
 
@@ -57,8 +63,6 @@ Edit the your ./.bashrc file, to include the following lines (be sure that each 
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/lib/jvm/java-17-openjdk-amd64/lib/:/usr/lib/jvm/java-17-openjdk-amd64/lib/server/:/usr/lib/swi-prolog/lib/:usr/lib/swi-prolog/lib/x86_64-linux/
 
 export LD_PRELOAD=/usr/lib/swi-prolog/lib/x86_64-linux/libjpl.so
-
-
 
 3) Installing biopatternsg (git option):
 
