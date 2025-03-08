@@ -8,7 +8,7 @@ If you have access to a server running biopatternsg, use the following programs 
 
 1) Open up a terminal a secure shell terminal using the ssh command.
 
-If you are a Windows user:
+If you are a Windows user install:
 
 2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. Useful to explore your data in the server.
 
