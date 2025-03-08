@@ -346,4 +346,4 @@ BioPatternsg
 
 2.- ESPAÑOL
 
-Proceed as described in section 4. To go deep in the use of the bipatternsg system you can go to [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin). 
+Proceed as described in section 8. To go deep in the use of the bipatternsg system you can go to [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin). 
