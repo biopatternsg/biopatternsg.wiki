@@ -320,7 +320,7 @@ $ git remote add origin https://github.com/biopatternsg/biopatternsg.git
 
 $ git pull origin master
 
-please, copy the local folders data and minery, from the biopatternsg folder, to the biopatternsg-nb folder. This will offer to you the data and the minery examples needed to run the system properly (see step 3 and 4).
+please, copy the local folders data and minery, from the biopatternsg folder, to the biopatternsg-nb folder. This will offer to you the data and the minery examples needed to run the system properly.
 
 Activate the biopatternsg's python virtual enviroment as we describe in 3.
 
