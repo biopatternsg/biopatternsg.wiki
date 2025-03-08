@@ -103,6 +103,10 @@ export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$JAVA_HOME/lib/:$JAVA_HOME/lib/server/:$
 
 export LD_PRELOAD=$SWI_PROLOG_HOME/lib/x86_64-linux/libjpl.so:$JAVA_HOME/lib/server/libjvm.so
 
+Update the shell.
+
+$ source ~/.bashrc
+
 
 
 ========================================================
