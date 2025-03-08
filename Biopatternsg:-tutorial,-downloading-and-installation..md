@@ -4,9 +4,11 @@ Welcome to the biopatternsg wiki!
 
 Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation that we explains here runs on a machine with Linux Debian 12, Python Python 3.11.2, Java 17, and Prolog version 9.0.4.
 
-If you are a Windows user and you have access to a server running biopatternsg, use the following programs to get access and run modelling processes:
+If you have access to a server running biopatternsg, use the following programs to get access and run modelling processes:
 
-1) Open up a terminal using the cmd command, and then, open up a secure shell terminal using the ssh command.
+1) Open up a terminal a secure shell terminal using the ssh command.
+
+If you are a Windows user:
 
 2) [WinSCP](https://winscp.net/), to access the server in the explorer mode. Useful to explore your data in the server.
 
