@@ -119,8 +119,6 @@ $ source ~/.bashrc
 
 Here we use miniconda to manage python virtual environments; please proceed as follows.
 
-$ cd \$HOME
-
 $ mkdir -p ~/miniconda
 
 $ wget https://repo.anaconda.com/miniconda/Miniconda3-latest-Linux-x86_64.sh -O ~/miniconda/miniconda.sh
