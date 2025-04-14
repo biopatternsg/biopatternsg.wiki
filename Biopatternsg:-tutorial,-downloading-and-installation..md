@@ -6,7 +6,7 @@ Biopatterns runs on Linux environments so far, but once installed on a server, i
 
 If you have access to a server running biopatternsg, use the following programs to get access and run modelling processes:
 
-1) Open up a terminal a secure shell terminal using the ssh command.
+1) Open up a secure shell terminal using the ssh command.
 
 If you are a Windows user install:
 
