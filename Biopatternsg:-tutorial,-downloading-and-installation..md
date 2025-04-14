@@ -14,7 +14,9 @@ If you are a Windows user install:
 
 Go directly to the section 4 of this guide (Sections 1, 2 and 3, are for the administrator of the system)
 
-++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+========================================================
+
 
 For developers:
 At the end of this guide an example using NetBeans will show you how to get access to the code and run the system; please before that, follow the instructions below, to be sure that everything is well configured and working.
