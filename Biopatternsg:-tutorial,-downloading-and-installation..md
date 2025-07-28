@@ -223,19 +223,16 @@ At this point you are ready to run and track a modelling process...
 Biopatternsg includes two folders ("data" and "minery"),  to illustrate the modeling process and the kind of results
 that they produce. Going to the data folder we will see a folder named COVID_19, which contains different data settings for different modeling process for COVID-19; let's say we shoose  COVID-19-IMMUNOLOGY from them. Below are the files that we will see in the data/COVID-19/COVID-19-IMMUNOLOGY folder; it is important to know about them before we start a modeling process.
 
-a) SARS-COV-2-DNASeq: (optional). This file contains the DNA sequence of a gene, and it is used by the user to explore and offer homologs gene names when a modeling process starts. 
+a) SARS-COV-2-Regulatory. Normally the file related to this option contains the regulatory DNA sequence of a gene and it is used by the system to explore transcription factors for it. In this example we are modelling a GRN for a disease and transcription factors are not used but normally, when you are modeling a GRN for a gene, they are.
 
-b) SARS-COV-2-Regulatory: This file contains the regulatory DNA sequence of a gene, and it is used by the system to explore transcription factors for it. In this example we are modelling a GRN (Gene Regulatory Network) for a disease, and transcription factors are not used for it, but normally they are.
+b) expert_objects.txt. This file lists the initial set of objects for the network to model.
 
-c) expert_objects.txt: This file contains the initial list of protein names and ligands, provided by the expert. These are the initial
-biological objects from where to start the modeling process.
+c) homologous (optional). This file lists the names of homologous proteins related to a protein or some proteins of interest. In this experiment the file is empty.
 
-d) homologous: an optional list of homologs genes names.
-
-e) pubmed_IDsExp: an optional list of pubmed IDs to include.
+d) pubmed_IDsExp (optional). It corresponds to a list of PubMed IDs of abstracts that the user/expert wants to be included in the network’s modeling.
 
 
-Let's run a modelling process:
+Now let's run a modelling process:
 
 Activate an screen session to track your experiment.
 
