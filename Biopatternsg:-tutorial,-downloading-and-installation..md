@@ -223,10 +223,9 @@ At this point you are ready to run and track a modelling process...
 Biopatternsg includes two folders ("data" and "minery"),  to illustrate the modeling process and the kind of results
 that they produce. Going to the data folder we will see a folder named COVID_19, which contains different data settings for different modeling process for COVID-19; let's say we shoose  COVID-19-IMMUNOLOGY from them. Below are the files that we will see in the data/COVID-19/COVID-19-IMMUNOLOGY folder; it is important to know about them before we start a modeling process.
 
-a) COVID-19DNASeq: (optional). This file contains the DNA sequence of a gene, and it is used by the user to explore and offer homologs gene names when a modeling process starts. 
+a) SARS-COV-2-DNASeq: (optional). This file contains the DNA sequence of a gene, and it is used by the user to explore and offer homologs gene names when a modeling process starts. 
 
-b) COVID-19RegProm: This file contains the regulatory DNA sequence of a gene, and it is used by the system to explore transcription factors for it.
-In this example we are modelling a GRN (Gene Regulatory Network) for a disease, and transcription factors are not used for it, but normally they are.
+b) SARS-COV-2-Regulatory: This file contains the regulatory DNA sequence of a gene, and it is used by the system to explore transcription factors for it. In this example we are modelling a GRN (Gene Regulatory Network) for a disease, and transcription factors are not used for it, but normally they are.
 
 c) expert_objects.txt: This file contains the initial list of protein names and ligands, provided by the expert. These are the initial
 biological objects from where to start the modeling process.
