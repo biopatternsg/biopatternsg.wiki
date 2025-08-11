@@ -180,8 +180,6 @@ It must shows something like:
 
  > README.TXT         % Includes this installation guide.
 
- > bioinformant_summarizer % The Summarizer system that allows the processing of abstracts.
-
  > scripts        % Scripts for the development of queries and the regulatory pathways searches.
 
 
@@ -344,4 +342,4 @@ BioPatternsg
 
 2.- ESPAÑOL
 
-Proceed as described in section 8. To go deep in the use of the bipatternsg system you can go to [the researcher's guide](https://drive.google.com/file/d/1OlNQEu4D1BFIQ5gdv2SRAnZQlucjmN0V/view?usp=sharin). 
+Proceed as described in section 8. To go deep in the use of the bipatternsg system you can go to [the researcher's guide](https://drive.google.com/file/d/1gL2lu4MwYnfMy7ClYKpeBvKR-BN0og96/view?usp=sharing). 
