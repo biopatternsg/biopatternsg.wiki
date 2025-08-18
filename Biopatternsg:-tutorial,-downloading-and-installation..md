@@ -264,7 +264,7 @@ Number of searching levels (Number of levels to build the network): 3
 
 Do you want to specify your own set of PubMed IDs? ..(Y/N): n
 
-Number of PubMed IDs for every pair of combined symbols: 10
+Number of PubMed IDs for every pair of combined symbols: 40
 
 Only short names to combine and generate paired symbols... (Y/N): y
 
