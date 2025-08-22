@@ -282,7 +282,7 @@ search JAK3......
 At his point you can leave the modeling process running as it will spend some time before ending. 
 To leave your modeling process running, use the Ctrl + a + d keys. You can leave the server at that moment and later recover your session using screen -r. Once your session has finished you can end the tracking of your terminal using Ctrl + d.
 
-For details about the system and the way it works, please go to [the researcher's guide](https://drive.google.com/file/d/1VPTZJMTBMrV5XpLhAdvjEVo7BF8hlBMJ/view?usp=sharing).
+For details about the system and the way it works, please go to [the researcher's guide](https://drive.google.com/file/d/1BpjIQI8F255-lj_LcF8m0tAJe-KFNmnd/view?usp=drive_link).
 
 
 **In case you have problems when you are running jpl in an experiment:**
@@ -343,4 +343,4 @@ BioPatternsg
 
 2.- ESPAÑOL
 
-Proceed as described in section 8. To go deep in the use of the bipatternsg system you can go to [the researcher's guide](https://drive.google.com/file/d/1VPTZJMTBMrV5XpLhAdvjEVo7BF8hlBMJ/view?usp=sharing). 
+Proceed as described in section 8. To go deep in the use of the bipatternsg system you can go to [the researcher's guide](https://drive.google.com/file/d/1BpjIQI8F255-lj_LcF8m0tAJe-KFNmnd/view?usp=drive_link). 
