@@ -12,7 +12,7 @@ If you are a Windows user install:
 
 2) [Filezilla](https://filezilla-project.org/download.php?type=client), to access the server in the explorer mode. Useful to explore your data in the server.
 
-if you are a user with an account on a server, go directly to the section 8 of this guide (Sections 1, 2 and 3, are for the administrator of the system)
+if you are a user with an account on a server, go directly to the section 8 of this guide.
 
 
 ========================================================
