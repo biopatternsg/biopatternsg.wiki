@@ -236,17 +236,13 @@ Activate an screen session to track your experiment.
 
 $ screen
 
-Activate biopatternsg's python virtual enviroment folder:
+Change to the biopatternsg's folder:
 
 $ cd ~/tools/biopatternsg
 
-$ source ~/miniconda/bin/activate
+Run the biopatternsg system using the following command and then choose a language:
 
-(base) $ conda activate biopatternsg
-
-Run the biopatternsg system using the following command; then choose a language:
-
-(biopatternsg) $ java -Xmx2048m -jar biopatternsg.jar
+(biopatternsg) $ ./biop.sh
 
 Choose COVID-19 from the network's list of GRNs available.
 
@@ -254,13 +250,13 @@ Choose COVID-19-IMMUNOLOGY from the modeling processes' list available.
 
 Set the following parameters to star a modeling process:
 
-Regulatory region file name: COVID-19RegProm
+Regulatory region file name: SARS-COV-2-Regulatory
 
 Confidence value for TFbind (0-100): 98
 
-Number of PDB objects (The amount of PDB objects that must be downloaded): 3
+Number of PDB objects (The amount of PDB objects that must be downloaded): 0
 
-Number of searching levels (Number of levels to build the network): 3
+Number of searching levels (Number of levels to build the network): 0
 
 Do you want to specify your own set of PubMed IDs? ..(Y/N): n
 
@@ -269,7 +265,7 @@ Number of PubMed IDs for every pair of combined symbols: 40
 Only short names to combine and generate paired symbols... (Y/N): y
 
 
-The modeling process will start, and you will see something like this:
+Then the modeling process will start, and you will see something like this:
 
 **Searching complementary information for the objects indicated by the expert..
  
