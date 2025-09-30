@@ -2,7 +2,7 @@ Welcome to the biopatternsg wiki!
 
 # **Biopatternsg: Installation, execution and tutorial**
 
-Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation that we explains here runs on a machine with Linux Debian 12, Python Python 3.11.2, Java 17, and Prolog version 9.0.4.
+Biopatterns runs on Linux environments so far, but once installed on a server, it can also be accessed from Windows. The installation that we explains here runs on a machine with Linux Debian 12, Python 3.11.2, Java 17, and Prolog version 9.0.4.
 
 If you have access to a server running biopatternsg, use the following programs to get access and run modelling processes:
 
