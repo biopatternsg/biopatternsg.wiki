@@ -256,6 +256,7 @@ Select search source for Transcription Factors:
 1. TFBind
 2. Jaspar
 3. TFBind/Jaspar
+
 1
 
 Note: for the options 2 and 3 above follow [this video tutorial](https://drive.google.com/file/d/1YrpvG-NLLg1wAwLDQwpCKVunOi38_FiV/view).
