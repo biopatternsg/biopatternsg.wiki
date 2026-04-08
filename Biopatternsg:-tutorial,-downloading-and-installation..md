@@ -170,17 +170,21 @@ It must shows something like:
 
  > biopatternsg.jar   % The system.
 
+ > biop.sh  % shell script to execute the system.
+
  > data   % Folder containing the data required for the different experiments related to each GRN.
+
+ > doc    % % Folder containing the guide for the use of the system.
 
  > language   % Texts messages used in the system's menus in different languages.
 
  > lib   % Libraries supporting the system.
 
- > minery   % It will contain the models for each GRN and the models' integration for each one of these.
+ > minery   % It will contain the models for each GRN and its models.
 
- > README.TXT         % Includes this installation guide.
+ > README.TXT
 
- > scripts        % Scripts for the development of queries and the regulatory pathways searches.
+ > scripts        % Python and Prolog scripts for the KB's construction, execution queries and the regulatory pathways searches.
 
 
 ========================================================
