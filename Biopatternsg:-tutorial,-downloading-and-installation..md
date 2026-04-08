@@ -246,13 +246,21 @@ Run the biopatternsg system using the following command and then choose a langua
 
 Choose COVID-19 from the network's list of GRNs available.
 
-Choose COVID-19-IMMUNOLOGY from the modeling processes' list available. 
+Choose COVID-19-IMMUNOLOGY from the modeling processes' list available.
 
 Set the following parameters to star a modeling process:
 
 Regulatory region file name: SARS-COV-2-Regulatory
 
-Confidence value for TFbind (0-100): 98
+Select search source for Transcription Factors:
+1. TFBind
+2. Jaspar
+3. TFBind/Jaspar
+1
+
+Note: for the options 2 and 3 above follow [this video tutorial](https://drive.google.com/file/d/1YrpvG-NLLg1wAwLDQwpCKVunOi38_FiV/view).
+
+Confidence value for TFs search (0-100): 98
 
 Number of PDB objects (The amount of PDB objects that must be downloaded): 0
 
@@ -260,7 +268,7 @@ Number of searching levels (Number of levels to build the network): 0
 
 Do you want to specify your own set of PubMed IDs? ..(Y/N): n
 
-Number of PubMed IDs for every pair of combined symbols: 40
+Number of PubMed IDs for every pair of combined symbols: 10
 
 Only short names to combine and generate paired symbols... (Y/N): y
 
