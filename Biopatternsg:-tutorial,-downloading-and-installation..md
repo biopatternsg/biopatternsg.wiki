@@ -263,7 +263,7 @@ Select search source for Transcription Factors:
 
 1
 
-Note: for the options 2 and 3 above follow [this video tutorial](https://drive.google.com/file/d/1YrpvG-NLLg1wAwLDQwpCKVunOi38_FiV/view).
+Note: for the options 2 and 3 above please go to [genome.ucsc.edu] (https://genome.ucsc.edu/) and follow [this video tutorial](https://drive.google.com/file/d/1YrpvG-NLLg1wAwLDQwpCKVunOi38_FiV/view).
 
 Confidence value for TFs search (0-100): 98
 
