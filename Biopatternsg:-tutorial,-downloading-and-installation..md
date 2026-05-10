@@ -255,6 +255,8 @@ Choose COVID-19-IMMUNOLOGY from the modeling processes' list available.
 Set the following parameters to star a modeling process:
 
 Regulatory region file name: SARS-COV-2-Regulatory
+(Please, set the name of the file with the regulatory region of an object
+of your interest. Be sure to provide the name correctly with its extension if the file has one).
 
 Select search source for Transcription Factors:
 1. TFBind
@@ -263,28 +265,44 @@ Select search source for Transcription Factors:
 
 1
 
-Note: for the options 2 and 3 above please go to [genome.ucsc.edu](https://genome.ucsc.edu/) and follow [this short video tutorial](https://drive.google.com/file/d/1YrpvG-NLLg1wAwLDQwpCKVunOi38_FiV/view).
+(Here we set the service to search for TFs for the DNA sequence provided above.
+For the options 2 and 3 above please go to [genome.ucsc.edu](https://genome.ucsc.edu/) and follow [this short video tutorial](https://drive.google.com/file/d/1YrpvG-NLLg1wAwLDQwpCKVunOi38_FiV/view)).
 
 Confidence value for TFs search (0-100): 98
+(This parameter sets that level of confidence we want for the FTs proposed from TFBind and Jaspar)
 
 Number of PDB objects (The amount of PDB objects that must be downloaded): 0
+(This means that for the moment we are not interested in objects from PDB.
+See the researcher's guide for details))
 
 Number of searching levels (Number of levels to build the network): 0
+(This sets the number of iterations on PDB searching for new objects for the network.
+Given that we set zero in the last parameter then this parameter must be zero too).
 
 Do you want to specify your own set of PubMed IDs? ..(Y/N): n
+(if you select yes in this parameter please provide the name of the file with the PubMed IDs)
 
 Number of PubMed IDs for every pair of combined symbols: 10
+(Here we set how many abstracts must be downloaded from PubMed
+for each one of the possible interactions in our network. The number
+provided (ten in this example) can be any; the larger the number the bigger the
+knowledge base of interactions and its documentation).
+
 
 Only short names to combine and generate paired symbols... (Y/N): y
+(This parameter sets if we want to only use the short names of our biological objects or not.
+If the option selected is yes then the modeling process is faster but least precise about the interactions.
+This option is useful when we are doing a first exploring experiment).
 
-
-Then the modeling process will start, and you will see something like this:
+Once we have finished the parameterization of the experiment then
+the modeling process will start, and we will see something like this:
 
 **Searching complementary information for the objects indicated by the expert..
  
 search JAK.......
 
 search JAK3......
+......
 ......
 
 
