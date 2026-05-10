@@ -276,7 +276,7 @@ Confidence value for TFs search (0-100): 98
 Number of PDB objects (The amount of PDB objects that must be downloaded): 0
 
 (This means that for the moment we are not interested in objects from PDB.
-See the researcher's guide available from the link below for details))
+See the [the researcher's guide](https://drive.google.com/file/d/1wUMuPg_Eu7RbxsfzKsymx7kKyxYgOMyu/view?usp=drive_link) for details)).
 
 Number of searching levels (Number of levels to build the network): 0
 
