@@ -298,10 +298,10 @@ knowledge base of interactions and its documentation).
 Only short names to combine and generate paired symbols... (Y/N): y
 
 (This parameter sets if we want to only use the short names of our biological objects or not.
-If the option selected is yes then the modeling process is faster but least precise about the interactions.
-This option is useful when we are doing a first exploring experiment).
+If the option selected is yes then the modeling process is faster but less precise about the interactions.
+This option yes is useful when we are doing the first exploring experiments).
 
-Once we have finished the parameterization of the experiment then
+Once we have finished the parameterization of our experiment the
 the modeling process will start, and we will see something like this:
 
 **Searching complementary information for the objects indicated by the expert..
