@@ -276,7 +276,7 @@ Confidence value for TFs search (0-100): 98
 Number of PDB objects (The amount of PDB objects that must be downloaded): 0
 
 (This means that for the moment we are not interested in objects from PDB.
-See the researcher's guide for details))
+See the researcher's guide available from the link below for details))
 
 Number of searching levels (Number of levels to build the network): 0
 
@@ -316,7 +316,7 @@ search JAK3......
 At his point you can leave the modeling process running as it will spend some time before ending. 
 To leave your modeling process running, use the Ctrl + a + d keys. You can leave the server at that moment and later recover your session using screen -r. Once your session has finished you can end the tracking of your terminal using Ctrl + d.
 
-For details about the system and the way it works, please go to [the researcher's guide](https://drive.google.com/file/d/1wUMuPg_Eu7RbxsfzKsymx7kKyxYgOMyu/view?usp=drive_link).
+For details about the system and the way it works, please go to [the researcher's guide](https://drive.google.com/file/d/1wUMuPg_Eu7RbxsfzKsymx7kKyxYgOMyu/view?usp=sharing).
 
 
 **In case you have problems when you are running jpl in an experiment:**
